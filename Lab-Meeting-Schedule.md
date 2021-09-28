@@ -1,5 +1,5 @@
 # Fay lab meeting schedule
-### In general, lab meetings are on Tuesdays from 1-2:30 in the lab (SMAST-E 245) but are being held remotely for now.
+### !!!NEW!!! We are trying out a new time for lab meetings: Wednesdays at 11:00am-12:30pm EST. There are two Quantfish workshops already scheduled for Tuesday 1:00-2:30 (in bold below). All other dates have been changed.
 
 ## Fall 2021
 
@@ -7,18 +7,18 @@
 * 09/14: Intros, discussion on Shoemaker et al. paper on reading technical methods
 * 09/21: Openscapes github clinic & Intros
 * 09/28: Lab devday
-* 10/05: Quantfish: Talya tenBrink (NOAA) on data visualization for the public
-* 10/12: Angelia - SSEEP dashboard overview, ESRI product overview (Monday class schedule) [Mon afternoon outing to sculpture park?]
-* 10/19: Quantfish: Kevin Pluck live-coding demonstration on animated data viz (Java/R)
-* 10/26:
-* 11/02:
-* 11/09: Quantfish? [AFS annual meeting happening this week]
-* 11/16: Amanda practice defense
-* 11/23: Quantfish?
-* 11/30:
-* 12/07: Quantfish? (Last day of Fall classes!)
-* 12/14:
-* 12/21:
+*** 10/05: Quantfish: Talya tenBrink (NOAA) on data visualization for the public**
+* 10/13: Angelia - SSEEP dashboard overview, ESRI product overview (Monday class schedule) [Mon afternoon outing to sculpture park?]
+*** 10/19: Quantfish: Kevin Pluck live-coding demonstration on animated data viz (Java/R)**
+* 10/27:
+* 11/03:
+* 11/10: Quantfish? [AFS annual meeting happening this week]
+* 11/17: Amanda practice defense
+* 11/24: Quantfish?
+* 12/01:
+* 12/08: Quantfish? (Last day of Fall classes!)
+* 12/15:
+* 12/22:
 
 
 ## Summer 2021
