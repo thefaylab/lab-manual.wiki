@@ -7,9 +7,9 @@
 * 09/14: Intros, discussion on Shoemaker et al. paper on reading technical methods
 * 09/21: Openscapes github clinic & Intros
 * 09/28: Lab devday
-*** 10/05: Quantfish: Talya tenBrink (NOAA) on data visualization for the public**
+* ** 10/05: Quantfish: Talya tenBrink (NOAA) on data visualization for the public**
 * 10/13: Angelia - SSEEP dashboard overview, ESRI product overview (Monday class schedule) [Mon afternoon outing to sculpture park?]
-*** 10/19: Quantfish: Kevin Pluck live-coding demonstration on animated data viz (Java/R)**
+* ** 10/19: Quantfish: Kevin Pluck live-coding demonstration on animated data viz (Java/R)**
 * 10/27:
 * 11/03:
 * 11/10: Quantfish? [AFS annual meeting happening this week]
