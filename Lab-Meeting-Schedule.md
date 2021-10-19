@@ -14,9 +14,9 @@
 * 11/03:
 * 11/10: Quantfish? [AFS annual meeting happening this week]
 * 11/17: Amanda practice defense
-* 11/24: Quantfish?
+* 11/24: Quantfish - JC + team (maybe)
 * 12/01:
-* 12/08: Quantfish? (Last day of Fall classes!)
+* 12/08: Quantfish - Kylee Dunham (pending) (Last day of Fall classes!)
 * 12/15:
 * 12/22:
 
