@@ -1,5 +1,4 @@
 # Fay lab meeting schedule
-### !!!NEW!!! We are trying out a new time for lab meetings: Wednesdays at 11:00am-12:30pm EST. There are two Quantfish workshops already scheduled for Tuesday 1:00-2:30 (in bold below). All other dates have been changed.
 
 ## Fall 2021
 
