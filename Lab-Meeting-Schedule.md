@@ -11,7 +11,7 @@
 * ** 10/19: Quantfish: Kevin Pluck live-coding demonstration on animated data viz (Java/R)**
 * 10/27: Openscapes squad - Pathways discussion & lab/community direction (Angelia lead)
 * 11/03: SSEEP abstracts chalk talk for ICES Early Career Symposium (Angelia & Catalina)
-* 11/10: Discussion on Lucey et al. 2021. Fish. Res. (Lucy lead) 
+* 11/10: Discussion on Lucey et al. 2021. Fish. Res. (Lucy lead, GF at UMP) 
 * 11/17: Amanda practice defense
 * 11/24: Quantfish - JC + team (maybe)
 * 12/01:
