@@ -12,7 +12,7 @@
 * 10/27: Openscapes squad - Pathways discussion & lab/community direction (Angelia lead)
 * 11/03: SSEEP abstracts chalk talk for ICES Early Career Symposium (Angelia & Catalina)
 * 11/10: Discussion on Lucey et al. 2021. Fish. Res. (Lucy lead, GF at UMP) 
-* 11/17: 
+* 11/17: Lab coffee date?
 * 11/24: Quantfish - JC + team (maybe)
 * 12/01:
 * 12/08: Quantfish - Kylee Dunham (pending) (Last day of Fall classes!)
