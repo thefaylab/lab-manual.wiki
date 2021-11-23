@@ -13,7 +13,7 @@
 * 11/03: SSEEP abstracts chalk talk for ICES Early Career Symposium (Angelia & Catalina)
 * 11/10: Discussion on Lucey et al. 2021. Fish. Res. (Lucy lead, GF at UMP) 
 * 11/17: Lab bonding!
-* 11/24: Quantfish - JC + team (maybe)
+* 11/24: Thursday schedule
 * 12/01:
 * 12/08: Quantfish - Kylee Dunham (pending) (Last day of Fall classes!)
 * 12/15:
