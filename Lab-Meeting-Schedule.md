@@ -15,7 +15,7 @@
 * 11/17: Lab bonding!
 * 11/24: Thursday schedule
 * 12/01:
-* 12/08: Quantfish - Kylee Dunham (pending) (Last day of Fall classes!)
+* 12/08: Quantfish - Kylee Dunham (Last day of Fall classes!)
 * 12/15:
 * 12/22:
 
