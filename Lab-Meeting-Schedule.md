@@ -6,30 +6,20 @@
 * 01/12: No Meeting, CINAR MSE workshop
 * 01/19: Intros, Lab logistics & culture revisit/discussion (GF lead)
 * 01/26: No Meeting, AFS Southern New England Chapter Meeting
-* 02/02: Visit with Dr. Abigail Tyrell (NEFSC) (host?)
-* 02/09: _QuantFish Workshop_
-* 02/16: 
-* 02/23: _QuantFish Workshop_
-* 03/02: 
+* 02/02: Visit with Dr. Abigail Tyrell (NEFSC) (__host?__)
+* 02/09: _QuantFish Workshop_ __TBD__
+* 02/16: __student lead__
+* 02/23: _QuantFish Workshop_ __TBD__
+* 03/02: __student lead__
 * 03/09: No Meeting, Spring Break
-* 03/16: _QuantFish Workshop_
-* 03/23: 
-* 03/30: _QuantFish Workshop_
-* 04/06: 
-* 04/13: _QuantFish Workshop_
-* 04/20: 
-* 04/27: _QuantFish Workshop_
-* 05/04: end of semester  
-
-* 09/07: LM proposal chalk talk (GF at MAFMC SSC)
-* 09/14: Intros, discussion on Shoemaker et al. paper on reading technical methods
-* 09/21: Openscapes github clinic & Intros
-* 09/28: Lab devday
-* ** 10/05: Quantfish: Talya tenBrink (NOAA) on data visualization for the public**
-* 10/13: Angelia - SSEEP dashboard overview, ESRI product overview (Monday class schedule) [Mon afternoon outing to sculpture park?]
-* ** 10/19: Quantfish: Kevin Pluck live-coding demonstration on animated data viz (Java/R)**
-* 10/27: Openscapes squad - Pathways discussion & lab/community direction (Angelia lead)
-
+* 03/16: _QuantFish Workshop_ __TBD__
+* 03/23: __student lead__
+* 03/30: _QuantFish Workshop_ __TBD__
+* 04/06: __student lead__
+* 04/13: _QuantFish Workshop_ __TBD__
+* 04/20: __student lead__
+* 04/27: _QuantFish Workshop_ __TBD__
+* 05/04: end of semester
 
 ## Fall 2021
 
