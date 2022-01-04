@@ -1,5 +1,36 @@
 # Fay lab meeting schedule
 
+## Spring 2022
+
+* 01/05: Asynchronous - spring scheduling, Dr. Raul Pacheco-Vega time/project management webinar
+* 01/12: No Meeting, CINAR MSE workshop
+* 01/19: Intros, Lab logistics & culture revisit/discussion (GF lead)
+* 01/26: No Meeting, AFS Southern New England Chapter Meeting
+* 02/02: Visit with Dr. Abigail Tyrell (NEFSC) (host?)
+* 02/09: _QuantFish Workshop_
+* 02/16: 
+* 02/23: _QuantFish Workshop_
+* 03/02: 
+* 03/09: No Meeting, Spring Break
+* 03/16: _QuantFish Workshop_
+* 03/23: 
+* 03/30: _QuantFish Workshop_
+* 04/06: 
+* 04/13: _QuantFish Workshop_
+* 04/20: 
+* 04/27: _QuantFish Workshop_
+* 05/04: end of semester  
+
+* 09/07: LM proposal chalk talk (GF at MAFMC SSC)
+* 09/14: Intros, discussion on Shoemaker et al. paper on reading technical methods
+* 09/21: Openscapes github clinic & Intros
+* 09/28: Lab devday
+* ** 10/05: Quantfish: Talya tenBrink (NOAA) on data visualization for the public**
+* 10/13: Angelia - SSEEP dashboard overview, ESRI product overview (Monday class schedule) [Mon afternoon outing to sculpture park?]
+* ** 10/19: Quantfish: Kevin Pluck live-coding demonstration on animated data viz (Java/R)**
+* 10/27: Openscapes squad - Pathways discussion & lab/community direction (Angelia lead)
+
+
 ## Fall 2021
 
 * 09/07: LM proposal chalk talk (GF at MAFMC SSC)
@@ -13,11 +44,11 @@
 * 11/03: SSEEP abstracts chalk talk for ICES Early Career Symposium (Angelia & Catalina)
 * 11/10: Discussion on Lucey et al. 2021. Fish. Res. (Lucy lead, GF at UMP) 
 * 11/17: Lab bonding!
-* 11/24: Thursday schedule
-* 12/01:
+* 11/24: Thursday schedule [no meeting]
+* 12/01: UW mini-workshop watch & discussion (Ducharme-Barth)
 * 12/08: Quantfish - Kylee Dunham (Last day of Fall classes!)
 * 12/15: Quantfish - Kylee Dunham (for real this time)
-* 12/22:
+* 12/22: Presentation from AM & CR on methods for evaluating spatial surveys (Angelia & Catalina)
 
 
 ## Summer 2021
