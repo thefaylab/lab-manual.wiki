@@ -2,24 +2,24 @@
 
 ## Spring 2022
 
-* 01/05: Asynchronous - spring scheduling, Dr. Raul Pacheco-Vega time/project management webinar
-* 01/12: No Meeting, CINAR MSE workshop
-* 01/19: Intros, Lab logistics & culture revisit/discussion (GF lead)
-* 01/26: No Meeting, AFS Southern New England Chapter Meeting
-* 02/02: Visit with Dr. Abigail Tyrell (NEFSC) (__host?__)
+* 01/05: __Asynchronous - spring scheduling, Dr. Raul Pacheco-Vega time/project management webinar__
+* 01/12: NO MEETING, CINAR MSE workshop
+* 01/19: __Intros, Lab logistics & culture revisit/discussion (GF lead)__
+* 01/26: NO MEETING, AFS Southern New England Chapter Meeting
+* 02/02: __Visit with Dr. Abigail Tyrell (NEFSC) (Angelia Lead)__ _**12:30PM meeting time_
 * 02/09: _QuantFish Workshop_ __TBD__
 * 02/16: __student lead__
 * 02/23: _QuantFish Workshop_ __TBD__
 * 03/02: __student lead__
-* 03/09: No Meeting, Spring Break
+* 03/09: NO MEETING, Spring Break
 * 03/16: _QuantFish Workshop_ __TBD__
-* 03/23: __ Maria Cristina Perez **student lead**__
+* 03/23: __Maria Cristina Perez Lead (TOPIC TBD)__
 * 03/30: _QuantFish Workshop_ __TBD__
-* 04/06: __student lead__
+* 04/06: __Whaling Museum Visit (Angelia Lead)__
 * 04/13: _QuantFish Workshop_ __TBD__
-* 04/20: __student lead__
+* 04/20: __Fishing Heritage Center Tour (Angelia Lead)__
 * 04/27: _QuantFish Workshop_ __TBD__
-* 05/04: end of semester
+* 05/04: __End of semester, summer planning__
 
 ## Fall 2021
 
