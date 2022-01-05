@@ -13,7 +13,7 @@
 * 03/02: __student lead__
 * 03/09: No Meeting, Spring Break
 * 03/16: _QuantFish Workshop_ __TBD__
-* 03/23: __student lead__
+* 03/23: __ Maria Cristina Perez student lead__
 * 03/30: _QuantFish Workshop_ __TBD__
 * 04/06: __student lead__
 * 04/13: _QuantFish Workshop_ __TBD__
