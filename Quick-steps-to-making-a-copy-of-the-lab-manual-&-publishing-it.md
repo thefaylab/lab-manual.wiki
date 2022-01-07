@@ -1,8 +1,8 @@
 Quick guide to making a copy of the lab manual that also publishes the book, and is able to be edited online and then is republished automatically (using GitHub Actions).  
 
 1. If you don't have one, create a free github user account and sign in. ([www.github.com](www.github.com))  
-2. From the lab manual repository page, fork the repository to your account. This will create your copy of the lab manual files on your own github account.
-[[https://github.com/thefaylab/lab-manual/blob/main/fork.PNG]]
+2. From the lab manual repository page, fork the repository to your account. This will create your copy of the lab manual files on your own github account.  
+[[https://github.com/thefaylab/lab-manual/blob/main/fork.png]]
 Here I created a copy in my personal user account rather than in our lab organization. After it does its thing you will see that the username for the repository is now yours, whereas before it was 'thefaylab/lab-manual'.
 3. Next, we need to tell github where the html files for the website are located so it can publish your lab manual. Under 'Settings' choose 'Pages'.
 Set the Source Branch to 'gh-pages'. Save.
