@@ -5,7 +5,7 @@
 * 01/05: __Asynchronous - spring scheduling, Dr. Raul Pacheco-Vega time/project management webinar__
 * 01/12: NO MEETING, CINAR MSE workshop
 * 01/19: __Intros, Lab logistics & culture revisit/discussion (GF lead)__
-* 01/26: NO MEETING, AFS Southern New England Chapter Meeting
+* 01/26: __TBD__ (AFS meeting cancelled). (GF away)
 * 02/02: __Visit with Dr. Abigail Tyrell (NEFSC) (Angelia Lead)__ _**12:30PM meeting time_
 * 02/09: _QuantFish Workshop_ __TBD__
 * 02/16: __Catalina Roman lead__
