@@ -10,7 +10,7 @@
 * 02/09: _QuantFish Workshop_ __TBD__
 * 02/16: __Catalina Roman lead__
 * 02/23: _QuantFish Workshop_ __TBD__
-* 03/02: __student lead__
+* 03/02: __Madeleine Guyant lead (TOPIC TBD)__
 * 03/09: NO MEETING, Spring Break
 * 03/16: _QuantFish Workshop_ __Sean Powers__
 * 03/23: __Maria Cristina Perez Lead (TOPIC TBD)__
