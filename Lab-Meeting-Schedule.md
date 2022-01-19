@@ -9,7 +9,7 @@
 * 02/02: __Visit with Dr. Abigail Tyrell (NEFSC) (Angelia Lead)__ _**12:30PM meeting time_
 * 02/09: _QuantFish Workshop_ __TBD__
 * 02/16: __Catalina Roman lead__
-* 02/23: _QuantFish Workshop_ __TBD__
+* 02/23: _QuantFish Workshop_ __Max Grezlik - Atlantic Menhaden__
 * 03/02: __Madeleine Guyant lead (TOPIC TBD)__
 * 03/09: NO MEETING, Spring Break
 * 03/16: _QuantFish Workshop_ __Sean Powers__
