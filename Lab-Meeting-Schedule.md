@@ -18,7 +18,7 @@
 * 04/06: __Whaling Museum Visit (Angelia Lead)__
 * 04/13: _QuantFish Workshop_ __TBD - NEFSC pop dy?__
 * 04/20: __Fishing Heritage Center Tour (Angelia Lead)__
-* 04/27: _QuantFish Workshop_ __TBD__
+* 04/27: _QuantFish Workshop_ __Laura Solinger - Oyster MSE__
 * 05/04: __End of semester, summer planning__
 
 ## Fall 2021
