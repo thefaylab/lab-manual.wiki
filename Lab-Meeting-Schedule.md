@@ -19,7 +19,7 @@
 * 04/13: _QuantFish Workshop_ - Status Assessment episode 2: Russell Browth (NEFSC Population Dynamics)
 * 04/20: __Fishing Heritage Center Tour (Angelia Lead)__
 * 04/27: _QuantFish Workshop_ - Laura Solinger: Oyster MSE
-* 05/04: _QuantFish Workshop_ - Jamie Tam ICES Panel on decision making in fisheries management
+* 05/04: _QuantFish Workshop_ - Jamie Tam ICES Panel on decision making in fisheries management (11am-1pm)
 
 ## Fall 2021
 
