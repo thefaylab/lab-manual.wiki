@@ -14,11 +14,11 @@
 * 03/09: NO MEETING, Spring Break
 * 03/16: _QuantFish Workshop_ __Sean Powers__
 * 03/23: __Maria Cristina Perez Lead (TOPIC TBD)__
-* 03/30: _QuantFish Workshop_ __USFWS Status Assessment__
-* 04/06: __Whaling Museum Visit (Angelia Lead)__
-* 04/13: _QuantFish Workshop_ __TBD - NEFSC pop dy?__
+* 03/30: __Whaling Museum Visit (Angelia Lead)__
+* 04/06: __QuantFish Workshop - Status Assessment episode 1: USFWS BSSS__
+* 04/13: _QuantFish Workshop - Status Assessment episode 2: NEFSC Population Dynamics
 * 04/20: __Fishing Heritage Center Tour (Angelia Lead)__
-* 04/27: _QuantFish Workshop_ __Laura Solinger - Oyster MSE__
+* 04/27: _QuantFish Workshop - Laura Solinger: Oyster MSE
 * 05/04: __End of semester, summer planning__
 
 ## Fall 2021
