@@ -14,7 +14,7 @@
 * 03/09: NO MEETING, Spring Break
 * 03/16: _QuantFish Workshop_ __Sean Powers__
 * 03/23: __Maria Cristina Perez Lead (TOPIC TBD)__
-* 03/30: __Whaling Museum Visit (Angelia Lead)__
+* 03/30: __Manuscript review (Amanda Lead)__
 * 04/06: __QuantFish Workshop - Status Assessment episode 1: Jonathan Cummings (USFWS BSSS)__
 * 04/13: _QuantFish Workshop_ - Status Assessment episode 2: Russell Browth (NEFSC Population Dynamics)
 * 04/20: __Fishing Heritage Center Tour (Angelia Lead)__
