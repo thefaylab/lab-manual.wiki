@@ -7,8 +7,8 @@
 * 01/19: __Intros, Lab logistics & culture revisit/discussion (GF lead)__
 * 01/26: __Social Media and Community Engagement Planning (Angelia Lead)__ (AFS meeting cancelled) (GF away) 
 * 02/02: __Visit with Dr. Abigail Tyrell (NEFSC) (Angelia Lead)__ _**12:30PM meeting time_
-* 02/09: _QuantFish Workshop_ Lucy McGinnis - Standardizing fishery catch rates for American plaice
-* 02/16: __Catalina Roman lead__
+* 02/09: __Lucy McGinnis - Standardizing fishery catch rates for American plaice__
+* 02/16: __Catalina Roman - SSEEP workshop synthesis & simulation demo__
 * 02/23: _QuantFish Workshop_ __Max Grezlik - Atlantic Menhaden__
 * 03/02: __Madeleine Guyant lead (TOPIC TBD)__
 * 03/09: NO MEETING, Spring Break
@@ -16,7 +16,7 @@
 * 03/23: __Maria Cristina Perez Lead (TOPIC TBD)__
 * 03/30: __Manuscript review (Amanda Lead)__
 * 04/06: __QuantFish Workshop - Status Assessment episode 1: Jonathan Cummings (USFWS BSSS)__
-* 04/13: _QuantFish Workshop_ - Status Assessment episode 2: Russell Browth (NEFSC Population Dynamics)
+* 04/13: _QuantFish Workshop_ - Status Assessment episode 2: Russell Brown (NEFSC Population Dynamics)
 * 04/20: __Fishing Heritage Center Tour (Angelia Lead)__
 * 04/27: _QuantFish Workshop_ - Laura Solinger: Oyster MSE
 * 05/04: _QuantFish Workshop_ - Jamie Tam ICES Panel on decision making in fisheries management (11am-1pm)
