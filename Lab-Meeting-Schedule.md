@@ -13,7 +13,7 @@
 * 03/02: __Madeleine Guyant lead (TOPIC TBD)__
 * 03/09: NO MEETING, Spring Break
 * 03/16: _QuantFish Workshop_ __Sean Powers__
-* 03/23: __Maria Cristina Perez Lead -- Talk with Timothy Miller (NOAA) -- WHAM state-space age-structured assessment model 
+* 03/23: __Maria Cristina Perez Lead__   -- Talk with Timothy Miller (NOAA) -- WHAM state-space age-structured assessment model 
 * 03/30: __Manuscript review (Amanda Lead)__
 * 04/06: __QuantFish Workshop - Status Assessment episode 1: Jonathan Cummings (USFWS BSSS)__
 * 04/13: _QuantFish Workshop_ - Status Assessment episode 2: Russell Brown (NEFSC Population Dynamics)
