@@ -11,10 +11,11 @@ Set the Source Branch to 'gh-pages'. Save.
 [[https://github.com/thefaylab/lab-manual/blob/main/wiki/Pages-gh-pages.png]]
 4. If you head back to the main repository page (www.github.com/your_user_name/lab-manual) you will see that the Environments on the bottom-right now has an Pending (and eventually Active) action to github-pages. Your lab manual is now published!
 [[https://github.com/thefaylab/lab-manual/blob/main/wiki/published-copy.png]]
-5. Now we want to authorize the workflow so that whenever you make changes to the Rmarkdown files containing the content of your lab manual (`Introduction.Rmd`, etc.), they get incorporated into the published version of the manual. To do this, go back to 'Settings' and click 'Secrets'.
+5. Now we want to authorize the workflow so that whenever you make changes to the Rmarkdown files containing the content of your lab manual (`Introduction.Rmd`, etc.), they get incorporated into the published version of the manual. To do this, go back to 'Settings' and click 'Secrets' then 'Actions'.
 [[https://github.com/thefaylab/lab-manual/blob/main/wiki/settings.png]]
-6. Add a 'Secret', give it the name EMAIL and enter the email address that is associated with your github user account. (that you used to create your github username)
+6. Click 'New Repositoy Secret' then Add a 'Secret', give it the name EMAIL and enter the email address that is associated with your github user account. (that you used to create your github username)
 [[https://github.com/thefaylab/lab-manual/blob/main/wiki/settings-newsecret.png]]
+[[https://github.com/thefaylab/lab-manual/blob/main/wiki/actions-secrets.png]]
 7. You are now ready to make changes to the lab manual content to personalize it. Click on one of the .Rmd files. Then click on the pencil icon in the top right to enter 'edit' mode. You can then make changes directly online. 
 [[https://github.com/thefaylab/lab-manual/blob/main/wiki/edit-file.png]]
 Once done, you want to save, or 'commit' these changes. At the bottom you can either hit 'Commit changes' straight away, or preferably, give future you a note about what the changes you made were (there's a default 'updated the file' but that's pretty vague!). Best to keep your message simple but specific.
