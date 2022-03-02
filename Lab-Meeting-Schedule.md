@@ -19,7 +19,7 @@
 * 04/13: _QuantFish Workshop_ - Status Assessment episode 2: Russell Brown (NEFSC Population Dynamics)
 * 04/20: __Fishing Heritage Center Tour (Angelia Lead)__
 * 04/27: _QuantFish Workshop_ - Laura Solinger: Oyster MSE
-* 05/04: _QuantFish Workshop_ - Jamie Tam ICES Panel on decision making in fisheries management (11am-1pm)
+* 05/04: _QuantFish Workshop_ __(11am-1pm)__ - Jamie Tam, Jonathan Cummings, Kate Glass, Evan Andrews: “How can Structured Decision Making, Risk Assessment and understanding behaviours in Fisheries Governance improve Integrated Ecosystem Assessments and Ecosystem Based Management?” __(11am-1pm)__
 
 ## Fall 2021
 
