@@ -10,9 +10,9 @@
 * 02/09: __Lucy McGinnis - Standardizing fishery catch rates for American plaice__
 * 02/16: __Catalina Roman - SSEEP workshop synthesis & simulation demo__
 * 02/23: _QuantFish Workshop_ __Max Grezlik - Atlantic Menhaden__
-* 03/02: __Madeleine Guyant lead (TOPIC TBD)__
+* 03/02: __Shut Up and Write Session (GF lead)__
 * 03/09: NO MEETING, Spring Break
-* 03/16: _QuantFish Workshop_ __JUST KIDDING__
+* 03/16: __[MAFMC SSC Meeting: 2022 State of the Ecosystem Report](https://www.mafmc.org/council-events/2022/march-2022-ssc-meeting)__ _**10:30AM meeting time_
 * 03/23: __IMS Symposium__ 
 * 03/30: __Manuscript review (Amanda Lead)__
 * 04/06: __QuantFish Workshop - Status Assessment episode 1: Jonathan Cummings (USFWS BSSS)__
