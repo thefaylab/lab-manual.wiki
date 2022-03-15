@@ -12,12 +12,12 @@
 * 02/23: _QuantFish Workshop_ __Max Grezlik - Atlantic Menhaden__
 * 03/02: __Madeleine Guyant lead (TOPIC TBD)__
 * 03/09: NO MEETING, Spring Break
-* 03/16: _QuantFish Workshop_ __Sean Powers__
-* 03/23: __Maria Cristina Perez Lead__   -- Talk with Timothy Miller (NOAA) -- WHAM state-space age-structured assessment model 
+* 03/16: _QuantFish Workshop_ __JUST KIDDING__
+* 03/23: __IMS Symposium__ 
 * 03/30: __Manuscript review (Amanda Lead)__
 * 04/06: __QuantFish Workshop - Status Assessment episode 1: Jonathan Cummings (USFWS BSSS)__
 * 04/13: _QuantFish Workshop_ - Status Assessment episode 2: Russell Brown (NEFSC Population Dynamics)
-* 04/20: __Fishing Heritage Center Tour (Angelia Lead)__
+* 04/20: __QuantFish Workshop - Sean Powers (Dauphin Island Sea Lab)__
 * 04/27: _QuantFish Workshop_ - Laura Solinger: Oyster MSE
 * 05/04: _QuantFish Workshop_ __(11am-1pm)__ - Jamie Tam, Jonathan Cummings, Kate Glass, Evan Andrews: “How can Structured Decision Making, Risk Assessment and understanding behaviours in Fisheries Governance improve Integrated Ecosystem Assessments and Ecosystem Based Management?” __(11am-1pm)__
 
