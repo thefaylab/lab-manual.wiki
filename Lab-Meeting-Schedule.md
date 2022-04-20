@@ -1,5 +1,15 @@
 # Fay lab meeting schedule
 
+## Summer 2022
+* 05/11: Cristina practice DMF seminar
+* 05/18:
+* 05/25:
+* 06/01:
+* 06/08:
+* 06/15:
+* 06/22:
+* 06/29:
+
 ## Spring 2022
 
 * 01/05: __Asynchronous - spring scheduling, Dr. Raul Pacheco-Vega time/project management webinar__
