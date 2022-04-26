@@ -27,7 +27,7 @@
 * 03/30: __Manuscript review (Amanda Lead)__
 * 04/06: _QuantFish Workshop_ - __Status Assessment episode 1: Jonathan Cummings (USFWS BSSS)__
 * 04/13: _QuantFish Workshop_ - __Laura Solinger: Oyster MSE__
-* 04/20: _QuantFish Workshop_ - __Sean Powers (Dauphin Island Sea Lab)__
+* 04/20: __Shut Up and Write Session (GF Lead)__
 * 04/27: _QuantFish Workshop_ - __Status Assessment episode 2: Russell Brown (NEFSC Population Dynamics)__
 * 05/04: _QuantFish Workshop **11AM - 1PM_ - __Jamie Tam, Jonathan Cummings, Kate Glass, Evan Andrews: “How can Structured Decision Making, Risk Assessment and understanding behaviours in Fisheries Governance improve Integrated Ecosystem Assessments and Ecosystem Based Management?”__
 
