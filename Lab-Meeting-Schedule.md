@@ -1,8 +1,8 @@
 # Fay lab meeting schedule
 
 ## Summer 2022
-* 05/11: Cristina practice DMF seminar
-* 05/18:
+* 05/11: 
+* 05/18: Cristina practice DMF seminar
 * 05/25:
 * 06/01:
 * 06/08:
