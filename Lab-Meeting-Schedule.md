@@ -2,7 +2,7 @@
 
 ## Summer 2022
 * 05/11: Working session
-* 05/18: 
+* 05/18: Summer planning meeting
 * 05/25:
 * 06/01:
 * 06/08:
