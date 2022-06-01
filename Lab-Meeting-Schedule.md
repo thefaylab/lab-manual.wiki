@@ -6,15 +6,15 @@
 * 05/25: Meeting with NOAA Sea Grant Fellow
 * 06/01: Annual reporting
 * 06/08: Book club #1 (forward, preface, and chapters 1 and 2)- Madeleine
-* 06/15: 
-* 06/22: Book club #2 (chapters 3 and 4)
-* 06/29:
+* 06/15: Book club #2 (chapters 3 and 4)- Angelia
+* 06/22: Cod fishery data rehearsal- Lucy
+* 06/29: Fluke MSE- Gavin
 * 07/06: Book club #3 (chapter 5)
-* 07/13:
+* 07/13: AM + CR WHAM presentation - model results only  [kickoff week for the NBHS internship]
 * 07/20: Book club #4 (chapters 6)
-* 07/27:
+* 07/27: Lucy (leadership) (Some people away at RStudio conference)
 * 08/03: Book club #5 (chapters 7)
-* 08/10:
+* 08/10: Rstudioconf & Shiny- Catalina
 * 08/17: Book club #6 (chapters 8)
 * 08/24:
 * 08/31: Book club #7 (chapter 9 and wrap up)
