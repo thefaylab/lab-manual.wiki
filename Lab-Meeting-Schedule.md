@@ -3,7 +3,7 @@
 ## Summer 2022
 * 05/11: Working session
 * 05/18: Summer planning meeting
-* 05/25: 
+* 05/25: Meeting with NOAA Sea Grant Fellow
 * 06/01: Annual reporting
 * 06/08: Book club #1 (forward, preface, and chapters 1 and 2)- Madeleine
 * 06/15: 
