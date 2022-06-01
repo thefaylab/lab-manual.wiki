@@ -5,17 +5,17 @@
 * 05/18: Summer planning meeting
 * 05/25: 
 * 06/01: Annual reporting
-* 06/08: Book club #1 (forward, preface, and chapter 1)- Madeleine
+* 06/08: Book club #1 (forward, preface, and chapters 1 and 2)- Madeleine
 * 06/15: 
-* 06/22: Book club #2 (chapter 2)
+* 06/22: Book club #2 (chapters 3 and 4)
 * 06/29:
-* 07/06: Book club #3 (chapter 3)
+* 07/06: Book club #3 (chapter 5)
 * 07/13:
-* 07/20: Book club #4 (chapters 4 and 5)
+* 07/20: Book club #4 (chapters 6)
 * 07/27:
-* 08/03: Book club #5 (chapters 6)
+* 08/03: Book club #5 (chapters 7)
 * 08/10:
-* 08/17: Book club #6 (chapters 7 and 8)
+* 08/17: Book club #6 (chapters 8)
 * 08/24:
 * 08/31: Book club #7 (chapter 9 and wrap up)
 
