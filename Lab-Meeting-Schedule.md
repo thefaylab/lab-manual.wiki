@@ -16,7 +16,7 @@
 * 08/03: Book club #5 (chapters 7)
 * 08/10: Rstudioconf & Shiny- Catalina
 * 08/17: Book club #6 (chapters 8)
-* 08/24:
+* 08/24: IFOP ppt (Cristina lead) 
 * 08/31: Book club #7 (chapter 9 and wrap up)
 
 
