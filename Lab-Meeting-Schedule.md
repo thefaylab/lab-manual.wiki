@@ -9,7 +9,7 @@
 * 06/15: Book club #2 (chapters 3 and 4)- Angelia
 * 06/22: Cod fishery data rehearsal- Lucy
 * 06/29: Fluke MSE- Gavin
-* 07/06: Book club #3 (chapter 5)
+* 07/06: Book club #3 (chapter 5) - Catalina
 * 07/13: AM + CR WHAM presentation - model results only  [kickoff week for the NBHS internship]
 * 07/20: Book club #4 (chapters 6)
 * 07/27: Lucy (leadership) (Some people away at RStudio conference)
