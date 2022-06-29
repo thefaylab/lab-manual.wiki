@@ -11,12 +11,12 @@
 * 06/29: Fluke MSE- Gavin
 * 07/06: Book club #3 (chapter 5) - Catalina
 * 07/13: AM + CR WHAM presentation - model results only  [kickoff week for the NBHS internship]
-* 07/20: Book club #4 (chapters 6)
+* 07/20: Book club #4 (chapters 6)- Cristina
 * 07/27: Lucy (leadership) (Some people away at RStudio conference)
 * 08/03: Book club #5 (chapters 7)
 * 08/10: Rstudioconf & Shiny- Catalina
-* 08/17: Book club #6 (chapters 8)
-* 08/24: IFOP ppt (Cristina lead) 
+* 08/17: IFOP ppt (Cristina lead)
+* 08/24: Book club #6 (chapters 8) 
 * 08/31: Book club #7 (chapter 9 and wrap up)
 
 
