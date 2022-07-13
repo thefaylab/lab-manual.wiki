@@ -13,7 +13,7 @@
 * 07/13: AM + CR WHAM presentation - model results only  [kickoff week for the NBHS internship]
 * 07/20: Book club #4 (chapters 6)- Cristina
 * 07/27: Lucy (leadership) (Some people away at RStudio conference)
-* 08/03: Book club #5 (chapters 7)
+* 08/03: Book club #5 (chapters 7)- Madeleine
 * 08/10: Rstudioconf & Shiny- Catalina
 * 08/17: IFOP ppt (Cristina lead)
 * 08/24: Book club #6 (chapters 8) 
