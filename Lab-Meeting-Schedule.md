@@ -14,10 +14,10 @@
 * 07/20: Book club #4 (chapters 6)- Cristina
 * 07/27: Lucy (leadership) (Some people away at RStudio conference)
 * 08/03: Book club #5 (chapters 7)- Madeleine
-* 08/10: Rstudioconf & Shiny- Catalina
+* 08/10: Interns presentation (Elizabeth and Kenry)
 * 08/17: IFOP ppt (Cristina lead)
-* 08/24: Book club #6 (chapters 8) 
-* 08/31: Book club #7 (chapter 9 and wrap up)
+* 08/24: Rstudioconf & Shiny- Catalina 
+* 08/31: Book club #7 (chapter 8, 9 and wrap up)
 
 
 ## Spring 2022
