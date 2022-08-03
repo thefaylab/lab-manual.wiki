@@ -17,7 +17,7 @@
 * 08/10: Interns presentation (Elizabeth and Kenry)
 * 08/17: IFOP ppt (Cristina lead)
 * 08/24: Rstudioconf & Shiny- Catalina 
-* 08/31: Book club #7 (chapter 8, 9 and wrap up)
+* 08/31: Book club #7 (chapter 8, 9 and wrap up) (Lucy lead)
 
 
 ## Spring 2022
