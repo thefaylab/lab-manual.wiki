@@ -7,7 +7,7 @@
 * 09/28: TBD
 * 10/05: MSKeyRuns Review
 * 10/12: WGSAM
-* 10/19: TBD
+* 10/19: QuantFish: Emily Liljestrand, Department of Fisheries and Wildlife, Quantitative Fisheries Center, Michigan State University.  
 * 10/26: CAPAM Good Practices Workshop
 * 11/02: TBD
 * 11/09: TBD
