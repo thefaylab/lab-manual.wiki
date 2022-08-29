@@ -1,5 +1,24 @@
 # Fay lab meeting schedule
 
+## Fall 2022
+* 09/07: TBD
+* 09/14: TBD (no GF)
+* 09/21: No Meeting (ICES ASC & Fall BTS)
+* 09/28: TBD
+* 10/05: MSKeyRuns Review
+* 10/12: WGSAM
+* 10/19: TBD
+* 10/26: CAPAM Good Practices Workshop
+* 11/02: TBD
+* 11/09: TBD
+* 11/16: TBD
+* 11/23: No Meeting (Thanksgiving)
+* 11/30: TBD
+* 12/07: TBD
+* 12/14: TBD
+* 12/21: End of semester celebration
+
+
 ## Summer 2022
 * 05/11: Working session
 * 05/18: Summer planning meeting
