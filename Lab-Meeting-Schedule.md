@@ -2,7 +2,7 @@
 
 ## Fall 2022
 * 09/07: QuantFish: Grant Adams, PhD student in the School of Aquatic and Fishery Sciences, University of Washington.
-* 09/14: TBD (no GF)
+* 09/14: TBD (no GF), whale museum ??
 * 09/21: No Meeting (ICES ASC & Fall BTS)
 * 09/28: TBD
 * 10/05: MSKeyRuns Review
