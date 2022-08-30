@@ -13,7 +13,7 @@
 * 11/09: TBD
 * 11/16: TBD
 * 11/23: No Meeting (Thanksgiving)
-* 11/30: TBD
+* 11/30: QuantFish: Andrea Perreault, Quantitative fisheries scientist, PhD candidate at MI of Memorial University. 
 * 12/07: TBD
 * 12/14: TBD
 * 12/21: End of semester celebration
