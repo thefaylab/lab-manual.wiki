@@ -15,7 +15,7 @@
 * 11/23: No Meeting (Thanksgiving)
 * 11/30: QuantFish: Andrea Perreault, Quantitative fisheries scientist, PhD candidate at MI of Memorial University. 
 * 12/07: TBD
-* 12/14: TBD
+* 12/14: QuantFish: Kirstin Privitera, PhD student in the School of Aquatic and Fishery Sciences at the University of Washington.
 * 12/21: End of semester celebration
 
 
