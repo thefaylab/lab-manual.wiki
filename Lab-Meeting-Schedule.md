@@ -5,7 +5,7 @@
 * 09/14: Live work-through (no GF, AM, CR). 
 * 09/21: No Meeting (ICES ASC & Fall BTS)
 * 09/28: Ireland Review (AM).
-* 10/05: TBD
+* 10/05: How to make a personal website in Quarto (GF)
 * 10/12: WGSAM Working Group for Multispecies Stock Assessment Methods. Woods Hole.
 * 10/19: QuantFish: Emily Liljestrand, Department of Fisheries and Wildlife, Quantitative Fisheries Center, Michigan State University.  
 * 10/26: CAPAM Good Practices Workshop
