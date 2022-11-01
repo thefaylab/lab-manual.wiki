@@ -10,8 +10,8 @@
 * 10/19: QuantFish: Emily Liljestrand, Department of Fisheries and Wildlife, Quantitative Fisheries Center, Michigan State University.  
 * 10/26: CAPAM Good Practices Workshop
 * 11/02: Lucy practice defense
-* 11/09: Megan practice defense
-* 11/16: Catalina lead 
+* 11/09: Catalina, paper discussion
+* 11/16: Megan lead
 * 11/23: No Meeting (Thanksgiving)
 * 11/30: QuantFish: Andrea Perreault, Quantitative fisheries scientist, PhD candidate at MI of Memorial University. 
 * 12/07: QuantFish: Samantha Schiano, Master’s student in the University of Maryland, Marine Estuarine Environmental Sciences graduate program. 
