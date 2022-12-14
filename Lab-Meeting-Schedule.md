@@ -15,7 +15,7 @@
 * 11/23: No Meeting (Thanksgiving)
 * 11/30: Madeleine lead: R project for plant restoration in the USVI
 * 12/07: QuantFish: Samantha Schiano, Master’s student in the University of Maryland, Marine Estuarine Environmental Sciences graduate program. 
-* 12/14: QuantFish: Kristin Privitera-Johnson, PhD student in the School of Aquatic and Fishery Sciences at the University of Washington.
+* 12/14: Lab meeting: Gavin leads. Helping future us. 
 * 12/21: End of semester celebration
 
 
