@@ -1,5 +1,11 @@
 # Fay lab meeting schedule
 
+## Spring 2023
+* 01/23: Lab meeting
+* 01/30: QuantFish: Matt Damiano, Research Assistant at North Carolina State University (CMAST)
+
+
+
 ## Fall 2022
 * 09/07: QuantFish: Grant Adams, PhD student in the School of Aquatic and Fishery Sciences, University of Washington.
 * 09/14: Live work-through (no GF, AM, CR). 
