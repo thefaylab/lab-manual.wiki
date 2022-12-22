@@ -4,7 +4,9 @@
 * 01/23: Lab meeting
 * 01/30: QuantFish: Matt Damiano, Research Assistant at North Carolina State University (CMAST)
 * 02/13: QuantFish: Lee Cronin-Fine, PhD candidate in the Quantitative Ecology and Resource Management (QERM) program at the University of Washington. 
-
+* 03/13: QuantFish:
+* 03/27: QuantFish:
+* 04/10: QuantFish:  
 
 
 ## Fall 2022
