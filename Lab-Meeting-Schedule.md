@@ -10,11 +10,11 @@
 * 02/20: Public Holiday - No Meeting
 * 02/27: Lab meeting TBD
 * 03/06: Spring Break - No Meeting
-* 03/13: QuantFish:
+* 03/13: QuantFish: TBD
 * 03/20: Lab meeting TBD
-* 03/27: QuantFish:
+* 03/27: QuantFish: TBD
 * 04/03: Lab meeting TBD
-* 04/10: QuantFish:  
+* 04/10: QuantFish: TBD 
 * 04/17: Public Holiday - No Meeting (ECCWO Meeting)
 * 04/24: Lab meeting TBD (GF away)
 
