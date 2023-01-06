@@ -10,7 +10,7 @@
 * 02/20: Public Holiday - No Meeting
 * 02/27: Lab meeting TBD
 * 03/06: Spring Break - No Meeting
-* 03/13: QuantFish: Margaret Siple Research Fishery Biologist at NOAA - Alaska Fisheries Science Center
+* 03/13: QuantFish: Margaret Siple, Research Fishery Biologist at NOAA - Alaska Fisheries Science Center
 * 03/20: Lab meeting TBD
 * 03/27: QuantFish: TBD
 * 04/03: Lab meeting TBD
