@@ -1,20 +1,21 @@
 # Fay lab meeting schedule
 
 ## Spring 2023
-* 01/09: Lab meeting TBD
+* 01/09: Lab winter retreat meetings
+* 01/10: Lab winter retreat meetings
 * 01/16: Public Holiday - No Meeting
 * 01/23: Lab meeting TBD
-* 01/30: QuantFish: Matt Damiano, Research Assistant at North Carolina State University (CMAST)
+* 01/30: _QuantFish workshop_: Matt Damiano, Research Assistant at North Carolina State University (CMAST)
 * 02/06: Lab meeting TBD
-* 02/13: QuantFish: Lee Cronin-Fine, PhD candidate in the Quantitative Ecology and Resource Management (QERM) program at the University of Washington. 
+* 02/13: _QuantFish workshop_: Lee Cronin-Fine, PhD candidate in the Quantitative Ecology and Resource Management (QERM) program at the University of Washington. 
 * 02/20: Public Holiday - No Meeting
 * 02/27: Lab meeting TBD
 * 03/06: Spring Break - No Meeting
-* 03/13: QuantFish: Margaret Siple, Research Fishery Biologist at NOAA - Alaska Fisheries Science Center
+* 03/13: _QuantFish workshop_: Margaret Siple, Research Fishery Biologist at NOAA - Alaska Fisheries Science Center
 * 03/20: Lab meeting TBD
-* 03/27: QuantFish: TBD
+* 03/27: _QuantFish workshop_: TBD
 * 04/03: Lab meeting TBD
-* 04/10: QuantFish: TBD 
+* 04/10: _QuantFish workshop_: TBD 
 * 04/17: Public Holiday - No Meeting (ECCWO Meeting)
 * 04/24: Lab meeting TBD (GF away)
 
