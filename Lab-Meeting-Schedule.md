@@ -13,7 +13,7 @@
 * 03/06: Spring Break - No Meeting
 * 03/13: _QuantFish workshop_: Margaret Siple, Research Fishery Biologist at NOAA - Alaska Fisheries Science Center
 * 03/20: Lab meeting TBD
-* 03/27: _QuantFish workshop_: TBD
+* 03/27: _QuantFish workshop_: Emily Markowitz, Research Fisheries Biologist at NOAA Alaska Fisheries Science Center 
 * 04/03: Lab meeting TBD
 * 04/10: _QuantFish workshop_: TBD 
 * 04/17: Public Holiday - No Meeting (ECCWO Meeting)
