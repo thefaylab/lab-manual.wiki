@@ -4,7 +4,7 @@
 * 01/09: Lab winter retreat meetings
 * 01/10: Lab winter retreat meetings
 * 01/16: Public Holiday - No Meeting
-* 01/23: Lab meeting TBD
+* 01/23: [Getting back to Github](https://masalmon.eu/2023/01/12/git-github-casual/)
 * 01/30: _QuantFish workshop_: Matt Damiano, Research Assistant at North Carolina State University (CMAST)
 * 02/06: Lab meeting TBD
 * 02/13: _QuantFish workshop_: Lee Cronin-Fine, PhD candidate in the Quantitative Ecology and Resource Management (QERM) program at the University of Washington. 
