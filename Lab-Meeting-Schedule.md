@@ -9,7 +9,7 @@
 * 02/06: Lab meeting TBD
 * 02/13: _QuantFish workshop_: Lee Cronin-Fine, PhD candidate in the Quantitative Ecology and Resource Management (QERM) program at the University of Washington. 
 * 02/20: Public Holiday - No Meeting
-* 02/27: Lab meeting TBD
+* 02/27: Elevator pitches and introductions (Madeleine)
 * 03/06: Spring Break - No Meeting
 * 03/13: _QuantFish workshop_: Margaret Siple, Research Fishery Biologist at NOAA - Alaska Fisheries Science Center
 * 03/20: Lab meeting TBD
