@@ -1,5 +1,24 @@
 # Fay lab meeting schedule
 
+## Summer 2023
+* 05/08: **NO MEETING** - NSAW & FishPath meeting (no lab meeting) 
+* 05/15: Visit & Seminar: Dr Holly Kindsvater & Hailey Conrad (Virginia Tech)
+* 05/22:  **Reading Group**, _Gavin_ - Introduction & Chapters 1-2
+* 05/29: Slides in reveal.js using Quarto/Rmd - Gavin
+* 06/05:  **Reading Group**, _UNASSIGNED_ - Chapter 3 (Lisa Chong (UF) PhD defense)
+* 06/12: **Chalk Talk**, _Madeleine_ - FishPath & data limited stakeholder engagement
+* 06/19: **Reading Group**, _Madeleine_ - Chapter 4 (GF away)
+* 06/26: **Chalk Talk** _TBD & UNASSIGNED_ 
+* 07/03: **Reading Group**, _Gavin_ - Chapter 5
+* 07/10: **Chalk Talk**, _Angelia_ - TBD
+* 07/17: **Reading Group**, _Angelia_ - Chapter 6
+* 07/24: **Chalk Talk**, _Cristina_ - TBD (GF away) 
+* 07/31: **Reading Group**, _Cristina_ - Chapter 7 (GF away) 
+* 08/07: Intern practice presentation (GF away)
+* 08/14:  **Reading Group**, _Catalina_ - Chapter 8 (GF away) 
+* 08/21: **Chalk Talk**, _Catalina_ - TBD
+* 08/28:  **Reading Group**, _UNASSIGNED_ - Chapters 9-11
+
 ## Spring 2023
 * 01/09: Lab winter retreat meetings
 * 01/10: Lab winter retreat meetings
@@ -14,10 +33,10 @@
 * 03/13: _QuantFish workshop_: Margaret Siple, Research Fishery Biologist at NOAA - Alaska Fisheries Science Center
 * 03/20: Practice IMS presentations
 * 03/27: _QuantFish workshop_: Emily Markowitz, Research Fisheries Biologist at NOAA Alaska Fisheries Science Center 
-* 04/03: Catalina lead
+* 04/03: LinkedIn Exercise, Catalina lead
 * 04/10: _QuantFish workshop_: Kirstin Privitera-Johnson, PhD student in the School of Aquatic and Fishery Sciences at the University of Washington 
 * 04/17: Public Holiday - No Meeting (ECCWO Meeting)
-* 04/24: Angelia Lead (GF away)
+* 04/24: Resume and Cover letter tips, Angelia Lead (GF away)
 
 
 ## Fall 2022
