@@ -5,7 +5,7 @@
 * 05/15: Visit & Seminar: Dr Holly Kindsvater & Hailey Conrad (Virginia Tech)
 * 05/22:  **Reading Group**, _Gavin_ - Introduction & Chapters 1-2
 * 05/29: Slides in reveal.js using Quarto/Rmd - Gavin
-* 06/05:  **Reading Group**, _UNASSIGNED_ - Chapter 3 (Lisa Chong (UF) PhD defense)
+* 06/05:  **Reading Group**, _Kamran_ - Chapter 3 (Lisa Chong (UF) PhD defense)
 * 06/12: **Chalk Talk**, _Madeleine_ - FishPath & data limited stakeholder engagement
 * 06/19: **Reading Group**, _Madeleine_ - Chapter 4 (GF away)
 * 06/26: **Chalk Talk** _TBD & UNASSIGNED_ 
