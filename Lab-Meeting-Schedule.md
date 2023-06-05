@@ -17,7 +17,7 @@
 * 08/07: Intern practice presentation (GF away)
 * 08/14:  **Reading Group**, _Catalina_ - Chapter 8 (GF away) 
 * 08/21: **Chalk Talk**, _Catalina_ - TBD
-* 08/28:  **Reading Group**, _UNASSIGNED_ - Chapters 9-11
+* 08/28:  **Reading Group**, _Lu_ - Chapters 9-11
 
 ## Spring 2023
 * 01/09: Lab winter retreat meetings
