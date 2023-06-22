@@ -7,8 +7,9 @@
 * 05/29: **NO MEETING** - Memorial Day
 * 06/05: **Reading Group**, _Kamran_ - Chapter 3 (Lisa Chong (UF) PhD defense)
 * 06/12: **Chalk Talk**, _Madeleine_ - FishPath & data limited stakeholder engagement
-* 06/19: **Reading Group**, _Madeleine_ - Chapter 4 (GF away)
-* 06/26: **Chalk Talk**, _Gavin_ - Slides in reveal.js using Quarto/Rmd 
+* 06/19: **NO MEETING** - Juneteenth
+* 06/26: **Reading Group**, _Madeleine_ - Chapter 4
+* sometime later this summer: _Gavin_ - Slides in reveal.js using Quarto/Rmd 
 * 07/03: **Reading Group**, _Gavin_ - Chapter 5
 * 07/10: **Chalk Talk**, _Angelia_ - TBD
 * 07/17: **Reading Group**, _Angelia_ - Chapter 6
