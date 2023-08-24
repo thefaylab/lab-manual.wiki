@@ -7,7 +7,7 @@
 * 09/18: TBD
 * 09/25: TMB Workshop
 * 10/02: _QuantFish workshop_: Scott Large, Chief, NEFSC/Ecosystem Dynamics & Assessment Branch (ecosystem indicators using VAST)
-* 10/09: **NO MEETING** - Columbus Day
+* 10/09: **NO MEETING** - Indigenous Peoples' Day
 * 10/16: _QuantFish workshop_: Sarah Gaichas, Research Fishery Biologist, NFSC/Ecosystem Dynamics and Assessment Branch (bluefish prey index)
 * 10/30: TBD
 * 11/06: TBD
