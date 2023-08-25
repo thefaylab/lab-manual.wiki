@@ -14,7 +14,7 @@
 * 11/13: TBD
 * 11/20: TBD
 * 11/27: TBD
-* 12/04: TBD
+* 12/04: _QuantFish workshop_: Samara Nehemiah, PhD Candidate UMCES, NMFS/Sea Grant Population and Ecosystem Dynamics Fellow (TBD)
 * 12/11: TBD
 * 12/18: TBD
 
