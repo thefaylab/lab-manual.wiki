@@ -8,12 +8,12 @@
 * 09/25: TMB Workshop
 * 10/02: _QuantFish workshop_: Scott Large, Chief, NEFSC/Ecosystem Dynamics & Assessment Branch (ecosystem indicators using VAST)
 * 10/09: **NO MEETING** - Indigenous Peoples' Day
-* 10/16: _QuantFish workshop_: Sarah Gaichas, Research Fishery Biologist, NFSC/Ecosystem Dynamics and Assessment Branch (bluefish prey index)
+* 10/16: _QuantFish workshop_: Sarah Gaichas, Research Fishery Biologist, NEFSC/Ecosystem Dynamics and Assessment Branch (bluefish prey index)
 * 10/30: TBD
 * 11/06: TBD
 * 11/13: TBD
 * 11/20: TBD
-* 11/27: TBD
+* 11/27: _QuantFish workshop_: Andrew Jones, Fisheries Biologist, NEFSC/Fisheries Sampling Branch and Cooperative Research Branch (TBD)
 * 12/04: _QuantFish workshop_: Samara Nehemiah, PhD Candidate UMCES, NMFS/Sea Grant Population and Ecosystem Dynamics Fellow (TBD)
 * 12/11: TBD
 * 12/18: TBD
