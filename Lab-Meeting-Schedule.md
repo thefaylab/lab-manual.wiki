@@ -3,7 +3,7 @@
 ## Fall 2023 
 
 * 09/04: **NO MEETING** - Labor Day 
-* 09/11: TBD (GF, LM, AM out for ICES Conference in Spain)
+* 09/11: H&W chapter 12 -MG (GF, LM, AM out for ICES Conference in Spain)
 * 09/18: _QuantFish workshop_: Owen Liu, NRC Postdoctoral Research Associate, NWFSC (TBD)
 * 09/25: TMB Workshop
 * 10/02: _QuantFish workshop_: Scott Large, Chief, NEFSC/Ecosystem Dynamics & Assessment Branch (ecosystem indicators using VAST)
