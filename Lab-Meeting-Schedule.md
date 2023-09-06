@@ -11,7 +11,7 @@
 * 10/16: _QuantFish workshop_: Sarah Gaichas, Research Fishery Biologist, NEFSC/Ecosystem Dynamics and Assessment Branch (bluefish prey index)
 * 10/23: TBD
 * 10/30: TBD
-* 11/06: TBD
+* 11/06: _QuantFish workshop_: Chenghue Li, Postdoctoral Research Associate, NEFSC (TBD)
 * 11/13: TBD
 * 11/20: TBD
 * 11/27: _QuantFish workshop_: Andrew Jones, Fisheries Biologist, NEFSC/Fisheries Sampling Branch and Cooperative Research Branch (TBD)
