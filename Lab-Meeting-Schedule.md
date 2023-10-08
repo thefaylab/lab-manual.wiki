@@ -4,13 +4,13 @@
 
 * 09/04: **NO MEETING** - Labor Day 
 * 09/11: H&W chapter 12 -MG (GF, LM, AM out for ICES Conference in Spain)
-* 09/18: _QuantFish workshop_: Owen Liu, NRC Postdoctoral Research Associate, NWFSC (TBD)
+* 09/18: _QuantFish workshop_: Owen Liu, NRC Postdoctoral Research Associate, NWFSC (Atlantis west coast fishing footprints)
 * 09/25: TMB Workshop
 * 10/02: _QuantFish workshop_: Scott Large, Chief, NEFSC/Ecosystem Dynamics & Assessment Branch (ecosystem indicators using VAST)
 * 10/09: **NO MEETING** - Indigenous Peoples' Day
 * 10/16: _QuantFish workshop_: Sarah Gaichas, Research Fishery Biologist, NEFSC/Ecosystem Dynamics and Assessment Branch (bluefish prey index)
-* 10/23: TBD (idea: attend BSB RTA Review meeting)
-* 10/30: __hold date__
+* 10/23: What is a Lab Notebook and why you should have one (GF lead)
+* 10/30: TBD
 * 11/06: _QuantFish workshop_: Chenghue Li, Postdoctoral Research Associate, NEFSC (TBD)
 * 11/13: TBD
 * 11/20: TBD
