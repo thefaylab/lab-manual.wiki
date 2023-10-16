@@ -16,7 +16,7 @@
 * 11/20: TBD
 * 11/27: _QuantFish workshop_: Andrew Jones, Fisheries Biologist, NEFSC/Fisheries Sampling Branch and Cooperative Research Branch (TBD)
 * 12/04: _QuantFish workshop_: Samara Nehemiah, PhD Candidate UMCES, NMFS/Sea Grant Population and Ecosystem Dynamics Fellow (TBD)
-* 12/11: TBD
+* 12/11: Maria Cristina TBD
 * 12/18: Angelia Miller TBD
 
 ## Summer 2023
