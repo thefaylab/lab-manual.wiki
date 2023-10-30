@@ -12,7 +12,7 @@
 * 10/23: What is a Lab Notebook and why you should have one (GF lead)
 * 10/30: TBD
 * 11/06: _QuantFish workshop_: Chenghue Li, Postdoctoral Research Associate, NEFSC (TBD)
-* 11/13: TBD
+* 11/13: Kamran Walsh TBD
 * 11/20: TBD
 * 11/27: _QuantFish workshop_: Andrew Jones, Fisheries Biologist, NEFSC/Fisheries Sampling Branch and Cooperative Research Branch (TBD)
 * 12/04: _QuantFish workshop_: Samara Nehemiah, PhD Candidate UMCES, NMFS/Sea Grant Population and Ecosystem Dynamics Fellow (TBD)
