@@ -1,8 +1,12 @@
-Quick guide to making a copy of the lab manual that also publishes the book, and is able to be edited online and then is republished automatically (using GitHub Actions).  
+Quick guide to making a copy of the lab manual that also publishes the book, and is able to be edited online and then is republished automatically (using GitHub Actions).
+
+The lab manual was recently converted to Quarto. You'll notice that screenshots show `.Rmd` files, while the repository now contains `.qmd` files. This does not affect these instructions.
 
 1. If you don't have one, create a free github user account and sign in. ([www.github.com](www.github.com))  
 2. From the lab manual repository page, fork the repository to your account. This will create your copy of the lab manual files on your own github account.  
 [[https://github.com/thefaylab/lab-manual/blob/main/wiki/fork.png]]
+You must uncheck `Copy the main branch only` to be able publish to the `gh-pages` branch in the next step.
+[[https://github.com/thefaylab/lab-manual/blob/main/wiki/fork-uncheck-main.png]]
 Here I created a copy in my personal user account rather than in our lab organization. After it does its thing you will see that the username for the repository is now yours, whereas before it was 'thefaylab/lab-manual'.
 [[https://github.com/thefaylab/lab-manual/blob/main/wiki/fork-location.png]]
 [[https://github.com/thefaylab/lab-manual/blob/main/wiki/new-repo.png]]
@@ -18,7 +22,7 @@ Set the Source Branch to 'gh-pages'. Save.
 [[https://github.com/thefaylab/lab-manual/blob/main/wiki/settings-newsecret.png]]
 7. You are now ready to make changes to the lab manual content to personalize it. Click on one of the .Rmd files. Then click on the pencil icon in the top right to enter 'edit' mode. You can then make changes directly online. 
 [[https://github.com/thefaylab/lab-manual/blob/main/wiki/edit-file.png]]
-Once done, you want to save, or 'commit' these changes. At the bottom you can either hit 'Commit changes' straight away, or preferably, give future you a note about what the changes you made were (there's a default 'updated the file' but that's pretty vague!). Best to keep your message simple but specific.
+Once done, you want to save, or 'commit' these changes. You can either hit 'Commit changes' straight away, or preferably, give future you a note about what the changes you made were (there's a default 'updated the file' but that's pretty vague!). Best to keep your message simple but specific.
 [[https://github.com/thefaylab/lab-manual/blob/main/wiki/commit-changes.png]]
 8. Sit back and wait for the magic to happen! When you hit 'Commit changes' this triggers a GitHub Action workflow that runs a program to republish the book based on the changes. If you go to the 'Actions' tab you can watch this updating happen (and see if the workflow breaks). 
 [[https://github.com/thefaylab/lab-manual/blob/main/wiki/publishing-new-changes.png]]
