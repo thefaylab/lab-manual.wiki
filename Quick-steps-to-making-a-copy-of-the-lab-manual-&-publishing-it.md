@@ -13,7 +13,7 @@ Here I created a copy in my personal user account rather than in the Fay Lab org
 3. Next, we need to tell github where the html files for the website are located so it can publish your lab manual. Under 'Settings' choose 'Pages'.
 Set the Branch to 'gh-pages'. Save.
 [[https://github.com/thefaylab/lab-manual/blob/main/wiki/Pages-gh-pages2.png]]
-4. To view your published lab manual, head back to the main repository page (`github.com/your_user_name/lab-manual`). On the right side, under 'Settings', select 'Use your GitHub Pages website'.
+4. To view your published lab manual, head back to the main repository page (`github.com/your_user_name/lab-manual`). On the right side, click the gear-icon, select 'Use your GitHub Pages website'.
 [[https://github.com/thefaylab/lab-manual/blob/main/wiki/set-website-url.png]]
 Your lab manual is now published!
 [[https://github.com/thefaylab/lab-manual/blob/main/wiki/published-copy2.png]]
