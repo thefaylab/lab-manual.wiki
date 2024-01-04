@@ -10,11 +10,11 @@ The lab manual was recently converted to Quarto. You'll notice that screenshots 
 
 [[https://github.com/thefaylab/lab-manual/blob/main/wiki/fork-uncheck-main.png]]  
 Here I created a copy in my personal user account rather than in the Fay Lab organization. After it does its thing you will see that the username for the repository is now yours, whereas before it was 'thefaylab/lab-manual'.
-[[https://github.com/thefaylab/lab-manual/blob/main/wiki/fork-location.png]]
-[[https://github.com/thefaylab/lab-manual/blob/main/wiki/new-repo.png]]
+
+[[https://github.com/thefaylab/lab-manual/blob/main/wiki/new-repo2.png]]
 3. Next, we need to tell github where the html files for the website are located so it can publish your lab manual. Under 'Settings' choose 'Pages'.
-Set the Source Branch to 'gh-pages'. Save.
-[[https://github.com/thefaylab/lab-manual/blob/main/wiki/Pages-gh-pages.png]]
+Set the Branch to 'gh-pages'. Save.
+[[https://github.com/thefaylab/lab-manual/blob/main/wiki/Pages-gh-pages2.png]]
 4. If you head back to the main repository page (www.github.com/your_user_name/lab-manual) you will see that the Environments on the bottom-right now has an Pending (and eventually Active) action to github-pages. Your lab manual is now published!
 [[https://github.com/thefaylab/lab-manual/blob/main/wiki/published-copy.png]]
 5. Now we want to authorize the workflow so that whenever you make changes to the Rmarkdown files containing the content of your lab manual (`Introduction.Rmd`, etc.), they get incorporated into the published version of the manual. To do this, go back to 'Settings' and click 'Secrets' then 'Actions'.
