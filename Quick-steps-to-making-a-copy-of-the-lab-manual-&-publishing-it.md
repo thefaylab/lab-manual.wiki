@@ -4,12 +4,12 @@ The lab manual was recently converted to Quarto. You'll notice that screenshots 
 
 1. If you don't have one, create a free github user account and sign in. ([www.github.com](www.github.com))  
 2. From the lab manual repository page, fork the repository to your account. This will create your copy of the lab manual files on your own github account.  
-[[https://github.com/thefaylab/lab-manual/blob/main/wiki/fork.png]]  
+[[https://github.com/thefaylab/lab-manual/blob/main/wiki/fork2.png]]  
 
-You must **uncheck** `Copy the main branch only` to be able publish to the `gh-pages` branch in the next step 
+**Uncheck** `Copy the main branch only` to be able publish to the `gh-pages` branch in the next step 
 
 [[https://github.com/thefaylab/lab-manual/blob/main/wiki/fork-uncheck-main.png]]  
-Here I created a copy in my personal user account rather than in our lab organization. After it does its thing you will see that the username for the repository is now yours, whereas before it was 'thefaylab/lab-manual'.
+Here I created a copy in my personal user account rather than in the Fay Lab organization. After it does its thing you will see that the username for the repository is now yours, whereas before it was 'thefaylab/lab-manual'.
 [[https://github.com/thefaylab/lab-manual/blob/main/wiki/fork-location.png]]
 [[https://github.com/thefaylab/lab-manual/blob/main/wiki/new-repo.png]]
 3. Next, we need to tell github where the html files for the website are located so it can publish your lab manual. Under 'Settings' choose 'Pages'.
