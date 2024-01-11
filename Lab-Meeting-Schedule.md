@@ -1,5 +1,22 @@
 # Fay lab meeting schedule
 
+## Spring 2024 
+
+* 01/29: 
+* 02/05:
+* 02/12:
+* 02/19: **NO MEETING** - holiday
+* 02/26: 
+* 03/04: (World Fisheries Congress)
+* 03/11: **NO MEETING** - UMassD Spring Break
+* 03/18:
+* 03/25: Practice IMS presentations?
+* 04/01:
+* 04/08:
+* 04/15: **NO MEETING** - holiday
+* 04/22:
+* 04/29: 
+
 ## Fall 2023 
 
 * 09/04: **NO MEETING** - Labor Day 
