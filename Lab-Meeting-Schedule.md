@@ -4,9 +4,9 @@
 
 * 01/29: 
 * 02/05:
-* 02/12:
+* 02/12: _QuantFish workshop_: Adam Delargy
 * 02/19: **NO MEETING** - holiday
-* 02/26: 
+* 02/26:  _QuantFish workshop_: Benjamin Levy
 * 03/04: (World Fisheries Congress)
 * 03/11: **NO MEETING** - UMassD Spring Break
 * 03/18:
@@ -15,7 +15,7 @@
 * 04/08:
 * 04/15: **NO MEETING** - holiday
 * 04/22:
-* 04/29: 
+* 04/29:  _QuantFish workshop_: Catalina Roman
 
 ## Fall 2023 
 
