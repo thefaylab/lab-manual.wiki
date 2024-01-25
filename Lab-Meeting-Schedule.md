@@ -2,19 +2,19 @@
 
 ## Spring 2024 
 
-* 01/29: 
-* 02/05:
+* 01/29: Writing workshop: Concept planning, contributions
+* 02/05: Writing workshop: Outlines, getting flesh on the bones
 * 02/12: _QuantFish workshop_: Adam Delargy
 * 02/19: **NO MEETING** - holiday
 * 02/26:  _QuantFish workshop_: Benjamin Levy
 * 03/04: (World Fisheries Congress)
 * 03/11: **NO MEETING** - UMassD Spring Break
-* 03/18:
+* 03/18: Writing workshop: Figures / Tables
 * 03/25: Practice IMS presentations?
-* 04/01:
+* 04/01: Writing workshop: abstracts/titles
 * 04/08: _QuantFish workshop_: Katrina Zarrella
 * 04/15: **NO MEETING** - holiday
-* 04/22:
+* 04/22: Writing workshop: Review process
 * 04/29:  _QuantFish workshop_: Catalina Roman
 
 ## Fall 2023 
