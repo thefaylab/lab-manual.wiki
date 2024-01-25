@@ -12,7 +12,7 @@
 * 03/18:
 * 03/25: Practice IMS presentations?
 * 04/01:
-* 04/08: _QuantFish workshop_: _Waiting confirmation_
+* 04/08: _QuantFish workshop_: Katrina Zarrella
 * 04/15: **NO MEETING** - holiday
 * 04/22:
 * 04/29:  _QuantFish workshop_: Catalina Roman
