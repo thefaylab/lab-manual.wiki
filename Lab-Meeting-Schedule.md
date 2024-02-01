@@ -11,7 +11,7 @@
 * 03/11: **NO MEETING** - UMassD Spring Break
 * 03/18: Writing workshop: Figures / Tables
 * 03/25: Practice IMS presentations?
-* 04/01: Writing workshop: abstracts/titles
+* 04/01: Megan Winton PhD defense (1pm)
 * 04/08: _QuantFish workshop_: Katrina Zarrella
 * 04/15: **NO MEETING** - holiday
 * 04/22: Writing workshop: Review process
