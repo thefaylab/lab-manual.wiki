@@ -9,8 +9,8 @@
 * 02/26:  _QuantFish workshop_: Benjamin Levy
 * 03/04: (World Fisheries Congress)
 * 03/11: **NO MEETING** - UMassD Spring Break
-* 03/18: Writing workshop: Figures / Tables
-* 03/25: Practice IMS presentations?
+* 03/18: DEOS faculty candidate seminar & student meeting
+* 03/25: Writing workshop: Figures / Tables; Kamran practice IMS presentation?
 * 04/01: Megan Winton PhD defense (1pm)
 * 04/08: _QuantFish workshop_: Katrina Zarrella
 * 04/15: **NO MEETING** - holiday
