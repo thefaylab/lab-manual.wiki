@@ -16,7 +16,7 @@
 * 04/08: _QuantFish workshop_: Katrina Zarrella
 * 04/15: **NO MEETING** - holiday
 * 04/22: Writing workshop: Review process
-* 04/29:  _QuantFish workshop_: Catalina Roman
+* 04/29: Writing workshop
 
 ## Fall 2023 
 
