@@ -1,5 +1,25 @@
 # Fay lab meeting schedule
 
+
+## Summer 2024 
+
+* 05/13: 
+* 05/20: 
+* 05/27: NO MEETING (holiday) 
+* 06/03: 
+* 06/10: 
+* 06/17: Cod mgmt track peer review
+* 06/24: MAFMC mgmt track peer review
+* 07/01:
+* 07/08:
+* 07/15:
+* 07/22:
+* 07/29:
+* 08/05: 
+* 08/12: 
+* 08/19: 
+* 08/26: National SSC Meeting in Boston
+
 ## Spring 2024 
 
 * 01/29: Writing workshop: Concept planning, contributions
