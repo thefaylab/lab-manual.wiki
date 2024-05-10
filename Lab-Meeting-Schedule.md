@@ -6,10 +6,10 @@
 * 05/13: 
 * 05/20: 
 * 05/27: NO MEETING (holiday) 
-* 06/03: 
+* 06/03: ICES Working Group on Offshore Wind Development and Fisheries
 * 06/10: 
-* 06/17: Cod mgmt track peer review
-* 06/24: MAFMC mgmt track peer review
+* 06/17: Cod mgmt track peer review (can still meet just noting the activity)
+* 06/24: MAFMC mgmt track peer review (can still meet just noting the activity)
 * 07/01:
 * 07/08:
 * 07/15:
