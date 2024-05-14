@@ -4,20 +4,20 @@
 ## Summer 2024 
 
 * 05/13: planning meeting 
-* 05/20: Journal club: (Cata lead)
+* 05/20: Journal club: (**Cata** lead)
 * 05/27: NO MEETING (holiday) 
 * 06/03: ICES Working Group on Offshore Wind Development and Fisheries (Lia Away); IFOP peer review workshop (Cristina away).
-* 06/10: Book club (needs assigned): Difficult is not the same as impossible, Nothing is inevitable, Here’s where you come in, We are not doomed to climate chaos. Pages 3 - 32 
-* 06/17:  Lia Thesis defense practice (tentative). Also Cod mgmt track peer review (G: can still meet just noting the activity)
-* 06/24: Book club: Cata leads: Defeating the Fossil-Fuel Industry, A Climate Scientist’s Take on Hope, From Destruction to Abundance, Shared Solutions Are Our Greatest Hope and Strength. Pages 32 - 58. Also MAFMC mgmt track peer review (G: can still meet just noting the activity)
-* 07/01: Book club Kamran leads: Decolonizing climate coloniality, an indigenous systems approach to the climate crisis, how the ants moved the elephants in paris, to hell with drowning. Pages: 58 - 92
-* 07/08: needs assigned
-* 07/15: Book club Lia leads: An extremely, incomplete list of climate victories, What to do when the world is ending, Meeting the more and the morrow: What moral anguish, grief, and fear give us, Bigger than the easiest answer. Pages 92-124
-* 07/22: Cristina Assessment review 
-* 07/29: Book club Cristina leads: The asteroid and the fern, In praise of indirect consequences, From the hunger strike with love, Full narratives of love and hope. Pages 124-151 
-* 08/05: Book club (needs assigned) (Cata Away): Imagination Is a Muscle, Looking Forward from the Past: 2023 from 1973, Looking Back from the Future: 2023 from 2073, A Love Letter from the Clean Energy Future. Pages 151 - 177 
-* 08/12: Book club (needs assigned): Different ways of measuring: on renunciation and abundance, Packing and unpacking for an emergency, Not only a danger but a promise. Pages 177 - 199
-* 08/19: Luca thesis defense (tentative)
+* 06/10: Book club (**needs assigned**): Difficult is not the same as impossible, Nothing is inevitable, Here’s where you come in, We are not doomed to climate chaos. Pages 3 - 32 
+* 06/17:  **Lia** Thesis defense practice (tentative). Also Cod mgmt track peer review (G: can still meet just noting the activity)
+* 06/24: Book club: **Cata** leads: Defeating the Fossil-Fuel Industry, A Climate Scientist’s Take on Hope, From Destruction to Abundance, Shared Solutions Are Our Greatest Hope and Strength. Pages 32 - 58. Also MAFMC mgmt track peer review (G: can still meet just noting the activity)
+* 07/01: Book club **Kamran** leads: Decolonizing climate coloniality, an indigenous systems approach to the climate crisis, how the ants moved the elephants in paris, to hell with drowning. Pages: 58 - 92
+* 07/08: **needs assigned**
+* 07/15: Book club **Lia** leads: An extremely, incomplete list of climate victories, What to do when the world is ending, Meeting the more and the morrow: What moral anguish, grief, and fear give us, Bigger than the easiest answer. Pages 92-124
+* 07/22: **Cristina** Assessment review 
+* 07/29: Book club **Cristina** leads: The asteroid and the fern, In praise of indirect consequences, From the hunger strike with love, Full narratives of love and hope. Pages 124-151 
+* 08/05: Book club (**needs assigned**) (Cata Away): Imagination Is a Muscle, Looking Forward from the Past: 2023 from 1973, Looking Back from the Future: 2023 from 2073, A Love Letter from the Clean Energy Future. Pages 151 - 177 
+* 08/12: Book club (**needs assigned**): Different ways of measuring: on renunciation and abundance, Packing and unpacking for an emergency, Not only a danger but a promise. Pages 177 - 199
+* 08/19: **Luca** thesis defense (tentative)
 * 08/26: National SSC Meeting in Boston ([Eighth National SCS Workshop (2024) — U.S. Regional Fishery Management Councils (fisherycouncils.org)](https://www.fisherycouncils.org/ssc-workshops/scs-8))
 
 ## Spring 2024 
