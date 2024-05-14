@@ -13,8 +13,8 @@
 * 07/01:
 * 07/08:
 * 07/15:
-* 07/22:
-* 07/29:
+* 07/22: Cristina Assessment review 
+* 07/29: Book club Cristina leads: Essays: The asteroid and the fern, In praise of indirect consequences, From the hunger strike with love, Full narratives of love and hope. Pages 124-151 
 * 08/05: 
 * 08/12: 
 * 08/19: 
