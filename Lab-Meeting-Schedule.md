@@ -5,7 +5,7 @@
 
 * 05/13: planning meeting 
 * 05/20: Journal club: (**Cata** lead)
-* 05/27: NO MEETING (holiday) 
+* 05/27: **NO MEETING** (holiday) 
 * 06/03: ICES Working Group on Offshore Wind Development and Fisheries (Lia Away); IFOP peer review workshop (Cristina away).
 * 06/10: Book club (**needs assigned**): Difficult is not the same as impossible, Nothing is inevitable, Here’s where you come in, We are not doomed to climate chaos. Pages 3 - 32 
 * 06/17:  **Lia** Thesis defense practice (tentative). Also Cod mgmt track peer review (G: can still meet just noting the activity)
