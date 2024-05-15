@@ -15,7 +15,7 @@
 * 07/15: Book club **Lia** leads: An extremely, incomplete list of climate victories, What to do when the world is ending, Meeting the more and the morrow: What moral anguish, grief, and fear give us, Bigger than the easiest answer. Pages 92-124
 * 07/22: **Cristina** Assessment review 
 * 07/29: Book club **Cristina** leads: The asteroid and the fern, In praise of indirect consequences, From the hunger strike with love, Full narratives of love and hope. Pages 124-151 
-* 08/05: Book club (**needs assigned**) (Cata Away): Imagination Is a Muscle, Looking Forward from the Past: 2023 from 1973, Looking Back from the Future: 2023 from 2073, A Love Letter from the Clean Energy Future. Pages 151 - 177 
+* 08/05: Book club (**Luca** depending on work schedule) (Cata Away): Imagination Is a Muscle, Looking Forward from the Past: 2023 from 1973, Looking Back from the Future: 2023 from 2073, A Love Letter from the Clean Energy Future. Pages 151 - 177 
 * 08/12: Book club (**needs assigned**): Different ways of measuring: on renunciation and abundance, Packing and unpacking for an emergency, Not only a danger but a promise. Pages 177 - 199
 * 08/19: **Luca** thesis defense (tentative)
 * 08/26: National SSC Meeting in Boston ([Eighth National SCS Workshop (2024) — U.S. Regional Fishery Management Councils (fisherycouncils.org)](https://www.fisherycouncils.org/ssc-workshops/scs-8))
