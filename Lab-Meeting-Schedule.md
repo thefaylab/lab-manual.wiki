@@ -9,9 +9,9 @@
 * 06/03: ICES Working Group on Offshore Wind Development and Fisheries (Lia Away); IFOP peer review workshop (Cristina away).
 * 06/10: Book club (**Kamran**): Difficult is not the same as impossible, Nothing is inevitable, Here’s where you come in, We are not doomed to climate chaos. Pages 3 - 32 
 * 06/17:  **Lia** Thesis defense practice (tentative). Also Cod mgmt track peer review (G: can still meet just noting the activity)
-* 06/24: Book club: **Cata** leads: Defeating the Fossil-Fuel Industry, A Climate Scientist’s Take on Hope, From Destruction to Abundance, Shared Solutions Are Our Greatest Hope and Strength. Pages 32 - 58. Also MAFMC mgmt track peer review (G: can still meet just noting the activity)
-* 07/01: Book club **Kamran** leads: Decolonizing climate coloniality, an indigenous systems approach to the climate crisis, how the ants moved the elephants in paris, to hell with drowning. Pages: 58 - 92
-* 07/08: **needs assigned**
+* 06/24: SUSPENDED 
+* 07/01: Book club: **Cata** leads: Defeating the Fossil-Fuel Industry, A Climate Scientist’s Take on Hope, From Destruction to Abundance, Shared Solutions Are Our Greatest Hope and Strength. Pages 32 - 58.
+* 07/08: Book club **Kamran** leads: Decolonizing climate coloniality, an indigenous systems approach to the climate crisis, how the ants moved the elephants in paris, to hell with drowning. Pages: 58 - 92
 * 07/15: Book club **Lia** leads: An extremely, incomplete list of climate victories, What to do when the world is ending, Meeting the more and the morrow: What moral anguish, grief, and fear give us, Bigger than the easiest answer. Pages 92-124
 * 07/22: **Cristina** Assessment review 
 * 07/29: Book club **Cristina** leads: The asteroid and the fern, In praise of indirect consequences, From the hunger strike with love, Full narratives of love and hope. Pages 124-151 
