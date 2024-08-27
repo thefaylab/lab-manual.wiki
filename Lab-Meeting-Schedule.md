@@ -6,6 +6,7 @@
 * 09/09: Project Management 1/2
 * 09/16: Project Management 2/2
 * 09/23: Turkeyside chat - Lab manual review (GF lead)
+* 09/23: (2pm) Lenfest webinar - climate impacts on stock assessment (Bi & Jensen)
 * 09/30: 
 * 10/07: WGSAM
 * 10/14: **NO MEETING** - Indigenous Peoples' Day
