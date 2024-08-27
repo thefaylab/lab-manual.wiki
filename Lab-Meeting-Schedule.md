@@ -1,5 +1,15 @@
 # Fay lab meeting schedule
 
+## Fall 2024 
+
+* 09/09: Project Management 1/2 (Gavin lead)
+* 09/16: Project Management 2/2
+* 09/23: 
+* 09/30: 
+* 09/30: 
+* 09/30: 
+* 09/30: 
+* 09/30: 
 
 ## Summer 2024 
 
