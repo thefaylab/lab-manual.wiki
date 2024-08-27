@@ -2,14 +2,23 @@
 
 ## Fall 2024 
 
-* 09/09: Project Management 1/2 (Gavin lead)
+* 09/02: **NO MEETING** - Labor Day
+* 09/09: Project Management 1/2
 * 09/16: Project Management 2/2
-* 09/23: 
+* 09/23: Turkeyside chat - Lab manual review (GF lead)
 * 09/30: 
-* 09/30: 
-* 09/30: 
-* 09/30: 
-* 09/30: 
+* 10/07: WGSAM
+* 10/14: **NO MEETING** - Indigenous Peoples' Day
+* 10/21: 
+* 10/28: Turkeyside chat - TBD
+* 11/04: 
+* 11/11: **NO MEETING** - Veterans Day
+* 11/18: Turkeyside chat - TBD
+* 11/25: 
+* 12/02: QuantFish Workshop?
+* 12/09: Turkeyside chat 
+* 12/16: QuantFish Workshop?
+
 
 ## Summer 2024 
 
