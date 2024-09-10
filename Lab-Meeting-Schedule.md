@@ -16,8 +16,8 @@
 * 11/11: **NO MEETING** - Veterans Day
 * 11/18: Turkeyside chat - TBD
 * 11/25: 
-* 12/02: QuantFish Workshop?
-* 12/09: Turkeyside chat 
+* 12/02: QuantFish Workshop? Turkeyside chat?
+* 12/09: QuantFish Workshop - Chengxue Li  
 * 12/16: QuantFish Workshop?
 
 
