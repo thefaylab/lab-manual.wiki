@@ -3,14 +3,14 @@
 ## Fall 2024 
 
 * 09/02: **NO MEETING** - Labor Day
-* 09/09: Project Management 1/2
-* 09/16: Project Management 2/2
-* 09/23: Turkeyside chat - Lab manual review (GF lead)
+* 09/09: Project Management 1/3
+* 09/16: Project Management 2/3
+* 09/23: Project Management 3/3
 * 09/23: (2pm) Lenfest webinar - climate impacts on stock assessment (Bi & Jensen)
-* 09/30: Introduction to Unity 
-* 10/07: WGSAM
+* 09/30: Introduction to Unity (KW lead)
+* 10/07: Northeast Climate Resilient Fisheries Network meeting
 * 10/14: **NO MEETING** - Indigenous Peoples' Day
-* 10/21: 
+* 10/21: Turkeyside chat - Lab manual review (GF lead)
 * 10/28: Turkeyside chat - TBD
 * 11/04: 
 * 11/11: **NO MEETING** - Veterans Day
