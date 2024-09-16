@@ -15,7 +15,7 @@
 * 11/04: 
 * 11/11: **NO MEETING** - Veterans Day
 * 11/18: Turkeyside chat - TBD
-* 11/25: 
+* 11/25: QuantFish Workshop - Andrew Carr-Harris (starts at 1pm)
 * 12/02: QuantFish Workshop? Turkeyside chat?
 * 12/09: QuantFish Workshop - Chengxue Li  
 * 12/16: QuantFish Workshop?
