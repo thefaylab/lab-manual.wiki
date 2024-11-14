@@ -12,9 +12,9 @@
 * 10/14: **NO MEETING** - Indigenous Peoples' Day
 * 10/21: Turkeyside chat - Lab manual review (GF lead)
 * 10/28: Turkeyside chat - Update Lab Manual 
-* 11/04: 
+* 11/04: Shut up and Write session
 * 11/11: **NO MEETING** - Veterans Day
-* 11/18: Turkeyside chat - TBD
+* 11/18: Turkeyside chat - topic TBD (CP lead)
 * 11/25: QuantFish Workshop - Andrew Carr-Harris (starts at 1pm)
 * 12/02: QuantFish Workshop? Turkeyside chat?
 * 12/09: QuantFish Workshop - Chengxue Li  
