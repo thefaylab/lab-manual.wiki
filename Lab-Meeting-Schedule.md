@@ -18,7 +18,7 @@
 * 11/25: QuantFish Workshop - Andrew Carr-Harris (starts at 1pm)
 * 12/02: Practice ocean community SciComm workshop (SH & DS lead)
 * 12/09: QuantFish Workshop - Chengxue Li  
-* 12/16: QuantFish Workshop?
+* 12/16: Lab meeting - Cata leads (topic TBD)
 
 
 ## Summer 2024 
