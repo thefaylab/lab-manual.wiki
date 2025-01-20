@@ -1,7 +1,8 @@
 # Fay lab meeting schedule
 
 ## Spring 2025
-This page is under construction while we plan activities for the Spring 2025 Semester. Here is the schedule as a work in progress: **
+
+This page is under construction while we plan activities for the Spring 2025 Semester. Here is the schedule as a work in progress.
 
 * 01/28: 
 * 02/04: 
