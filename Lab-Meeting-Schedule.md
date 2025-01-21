@@ -2,22 +2,21 @@
 
 ## Spring 2025
 
-This page is under construction while we plan activities for the Spring 2025 Semester. Here is the schedule as a work in progress.
+* 01/28 - GF / State of the Lab/ PI Ask Me Anything 
+* 02/04 - SH + CR / Conversation about lab philosophy/culture
+* 02/11 - SH / Communications Coworking Session / Content Curation 
+* 02/18 [NO MEETING / MONDAY SCHEDULE] (Potentially QuantFish this week sometime)
+* 02/25 - SH / Workflows + Finding your R-hythm
+* 03/04 - CR - Presentation: Bycatch-Discard estimation (design-based) 
+* 03/11 [SPRING BREAK]
+* 03/18 - TBA
+* 03/25 - IMS Symposium Practice 
+* 04/01 - TBA
+* 04/08 - Amanda Hart QuantFish 
+* 04/15 - TBA
+* 04/22 - Catalina Roman QuantFish 
+* 04/29 - TBA
 
-* 01/28: 
-* 02/04: 
-* 02/11: 
-* 02/18: **NO MEETING **- Monday Schedule
-* 02/25: 
-* 03/04: 
-* 03/11: **NO MEETING** - Spring Break
-* 03/18: 
-* 03/25: 
-* 04/01: 
-* 04/08: **QuantFish Workshop** - Amanda Hart
-* 04/15: 
-* 04/22: 
-* 04/29: 
 
 ## Fall 2024 
 
