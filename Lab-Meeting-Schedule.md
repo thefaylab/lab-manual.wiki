@@ -14,8 +14,8 @@
 * 04/01 - TBA
 * 04/08 - Amanda Hart QuantFish 
 * 04/15 - TBA
-* 04/22 - Catalina Roman QuantFish 
-* 04/29 - TBA
+* 04/22 - Emily Liljestrand QuantFish 
+* 04/29 - Catalina Roman QuantFish
 
 
 ## Fall 2024 
