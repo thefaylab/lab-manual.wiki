@@ -11,7 +11,7 @@
 * 03/11 [SPRING BREAK]
 * 03/18 - TBA
 * 03/25 - IMS Symposium Practice 
-* 04/01 - TBA
+* 04/01 - Cristina leads (TBD)
 * 04/08 - Amanda Hart QuantFish 
 * 04/15 - TBA
 * 04/22 - Emily Liljestrand QuantFish 
