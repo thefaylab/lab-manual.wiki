@@ -5,11 +5,11 @@
 * 01/28 - GF / State of the Lab/ PI Ask Me Anything 
 * 02/04 - SH + CR / Conversation about lab philosophy/culture
 * 02/11 - SH / Communications Coworking Session / Content Curation 
-* 02/18 [NO MEETING / MONDAY SCHEDULE] (Potentially QuantFish this week sometime)
+* 02/18 – CR + SH / Part II: Redesigning & Realigning the Fay Lab Culture & Philosophy
 * 02/25 - SH / Workflows + Finding your R-hythm
-* 03/04 - CR - Presentation: Bycatch-Discard estimation (design-based) 
+* 03/04 [NO MEETING]
 * 03/11 [SPRING BREAK]
-* 03/18 - TBA
+* 03/18 - CR - Presentation: Bycatch-Discard estimation (design-based) 
 * 03/25 - IMS Symposium Practice 
 * 04/01 - Cristina leads (TBD)
 * 04/08 - Amanda Hart QuantFish 
