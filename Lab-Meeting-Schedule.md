@@ -8,7 +8,7 @@
 * 02/18 – CR + SH / Part II: Redesigning & Realigning the Fay Lab Culture & Philosophy
 * 02/25 - SH / Workflows + Finding your R-hythm
 * 03/04 [NO MEETING]
-* 03/11 [SPRING BREAK]
+* 03/11 [NO MEETING: Spring Break]
 * 03/18 - [NO MEETING: Department MS Defense] 
 * 03/25 - IMS Symposium Practice, **Lia** Thesis defense practice (tentative).
 * 04/01 - Cristina leads (TBD)
