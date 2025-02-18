@@ -9,7 +9,7 @@
 * 02/25 - SH / Workflows + Finding your R-hythm
 * 03/04 [NO MEETING]
 * 03/11 [SPRING BREAK]
-* 03/18 - CR - Presentation: Bycatch-Discard estimation (design-based) 
+* 03/18 - [NO MEETING: Department MS Defense] 
 * 03/25 - IMS Symposium Practice, **Lia** Thesis defense practice (tentative).
 * 04/01 - Cristina leads (TBD)
 * 04/08 - Amanda Hart QuantFish 
