@@ -10,7 +10,7 @@
 * 03/04 [NO MEETING]
 * 03/11 [NO MEETING: Spring Break]
 * 03/18 - [NO MEETING: Department MS Defense] 
-* 03/25 - IMS Symposium Practice, **Lia** Thesis defense practice (tentative).
+* 03/25 - IMS Symposium Presentation Practice 
 * 04/01 - Cristina leads (TBD)
 * 04/08 - Amanda Hart QuantFish 
 * 04/15 - Cole Monnahan QuantFish
