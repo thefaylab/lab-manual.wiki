@@ -12,7 +12,7 @@
 * 03/18 - [NO MEETING: Department MS Defense] 
 * 03/25 - IMS Symposium Presentation Practice 
 * 04/01 - CP: Surviving Comprehensive Exams
-* 04/08 - Amanda Hart QuantFish 
+* 04/08 - Gary Nelson QuantFish 
 * 04/15 - Cole Monnahan QuantFish
 * 04/22 - Emily Liljestrand QuantFish 
 * 04/29 - Catalina Roman QuantFish
