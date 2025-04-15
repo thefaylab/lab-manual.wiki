@@ -16,6 +16,7 @@
 * 04/15 - Cole Monnahan QuantFish
 * 04/22 - Emily Liljestrand QuantFish 
 * 04/29 - Catalina Roman QuantFish
+* 05/06 – Semester Wrap-Up Meeting
 
 
 ## Fall 2024 
