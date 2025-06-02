@@ -1,5 +1,21 @@
 # Fay lab meeting schedule
 
+## Summer 2025
+* 06/03 – Sci Comm Working Session
+* 06/10 – Culture & Philosophy Statement Realignment 
+* 06/17 – TBA
+* 06/24 – TAB 
+* 07/01 – TBA 
+* 07/08 – TBA
+* 07/15 – TBA
+* 07/22 – TBVA
+* 07/29 – Presentation Practice (AFS / Proposal)
+* 08/05 – TBA
+* 08/12 – TBA 
+* 08/19 – Presentation Practice 
+* 08/26 – Presentation Practice  
+
+
 ## Spring 2025
 
 * 01/28 - GF / State of the Lab/ PI Ask Me Anything 
