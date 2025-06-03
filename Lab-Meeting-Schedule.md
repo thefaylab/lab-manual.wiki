@@ -5,15 +5,14 @@
 * 06/10 – Culture & Philosophy Statement Realignment 
 * 06/17 – Collaborative Project Planning
 * 06/24 – Coworking Session  
-* 07/01 – TBA 
-* 07/08 – TBA
-* 07/15 – TBA
-* 07/22 – TBA
-* 07/29 – Presentation Practice (AFS / Proposal)
-* 08/05 – TBA
-* 08/12 – TBA 
-* 08/19 – Presentation Practice ( KR / KW )
-* 08/26 – Presentation Practice  
+* 07/01 – Book Club
+* 07/08 – Coworking Session
+* 07/15 – Book Club
+* 07/22 – Coworking Session
+* 07/29 – Presentation Practice ( AFS / Proposal )
+* 08/05 – Book Club
+* 08/12 – Coworking Session  
+* 08/19 – Presentation Practice ( KR / KW ) 
 
 
 ## Spring 2025
