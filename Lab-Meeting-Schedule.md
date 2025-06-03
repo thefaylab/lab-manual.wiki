@@ -3,8 +3,8 @@
 ## Summer 2025
 * 06/03 – Sci Comm Working Session
 * 06/10 – Culture & Philosophy Statement Realignment 
-* 06/17 – TBA
-* 06/24 – TBA 
+* 06/17 – Collaborative Project Planning
+* 06/24 – Coworking Session  
 * 07/01 – TBA 
 * 07/08 – TBA
 * 07/15 – TBA
