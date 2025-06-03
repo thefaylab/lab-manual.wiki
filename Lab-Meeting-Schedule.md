@@ -4,15 +4,15 @@
 * 06/03 – Sci Comm Working Session
 * 06/10 – Culture & Philosophy Statement Realignment 
 * 06/17 – TBA
-* 06/24 – TAB 
+* 06/24 – TBA 
 * 07/01 – TBA 
 * 07/08 – TBA
 * 07/15 – TBA
-* 07/22 – TBVA
+* 07/22 – TBA
 * 07/29 – Presentation Practice (AFS / Proposal)
 * 08/05 – TBA
 * 08/12 – TBA 
-* 08/19 – Presentation Practice 
+* 08/19 – Presentation Practice ( KR / KW )
 * 08/26 – Presentation Practice  
 
 
