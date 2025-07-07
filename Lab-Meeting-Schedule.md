@@ -3,7 +3,7 @@
 ## Summer 2025
 * 06/03 – Sci Comm Working Session
 * 06/10 – Culture & Philosophy Statement Realignment 
-* 06/17 – Collaborative Project Planning
+* 06/17 – Response to Reviewers Workshop (KR lead)
 * 06/24 – Coworking Session  
 * 07/01 – Book Club
 * 07/08 – Coworking Session
