@@ -9,10 +9,10 @@
 * 07/08 – Coworking Session (GF lead)
 * 07/15 – Board games for learning about SES, & Fish 'n Ships Aegean Sea (GF lead)
 * 07/22 – Coworking Session (SH lead)
-* 07/29 – Presentation Practice ( AFS / Proposal )
-* 08/05 – Book Club
+* 07/29 – AFS Presentation Practice 
+* 08/05 – Intern Presentation Practice 
 * 08/12 – Coworking Session  
-* 08/19 – Presentation Practice ( KR / KW ) 
+* 08/19 – Leah Crowe Guest Speaker
 
 
 ## Spring 2025
