@@ -13,6 +13,7 @@
 * 08/05 – Intern Presentation Practice 
 * 08/12 – Coworking Session  
 * 08/19 – Leah Crowe Guest Speaker
+* 08/26 – ICES Presentation Practice?
 
 
 ## Spring 2025
