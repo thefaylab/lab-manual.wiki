@@ -13,7 +13,7 @@
 * 08/05 – Intern Presentation Practice 
 * 08/12 – ICES Presentation Practice (KW & SW)  
 * 08/19 – Leah Crowe Guest Speaker
-* 08/26 – TBD
+* 08/26 – lab hacky hour - tradeoff visualization
 
 
 ## Spring 2025
