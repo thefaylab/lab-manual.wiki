@@ -11,7 +11,7 @@
 * 11/02-11/03 - Lab Retreat
 * 11/05 - TBD
 * 11/12 - TBD
-* 11/19 - TBD
+* 11/19 - TBD (CR lead)
 * 11/26 - [NO MEETING: Thanksgiving]
 * 12/03 - Job discussion exercise (OM lead)
 * 12/10 - TBD
