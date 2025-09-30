@@ -3,8 +3,8 @@
 ## Fall 2025
 * 09/17 – Meet the lab (KR facilitate)
 * 09/24 - EFH source document project primer (KR lead)
-* 10/01 - Hydra self testing (CP lead)
-* 10/08 - TBD (SH lead)
+* 10/01 - Lab status overview + Q&A (GF) & Maths Rhetoric (SW)
+* 10/08 - Performance testing of a multispecies assessment model (CP lead)
 * 10/15 - Using Zotero in RMarkdown (SW lead)
 * 10/22 - TBD (KW lead)
 * 10/29 - [NO MEETING: UMassD mental health day]
