@@ -5,8 +5,8 @@
 * 09/24 - EFH source document project primer (KR lead)
 * 10/01 - Lab status overview + Q&A (GF) & Maths Rhetoric (SW)
 * 10/08 - Performance testing of a multispecies assessment model (CP lead)
-* 10/15 - Using Zotero in RMarkdown (SW lead)
-* 10/22 - Lab Retreat Planning (KW lead)
+* 10/15 - Lab Retreat Planning (KW lead)
+* 10/22 - TBD
 * 10/29 - [NO MEETING: UMassD mental health day]
 * 11/02-11/03 - Lab Retreat
 * 11/05 - TBD
