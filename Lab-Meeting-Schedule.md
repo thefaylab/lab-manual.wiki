@@ -9,7 +9,7 @@
 * 10/22 - Zotero intro (SW lead)
 * 10/29 - [NO MEETING: UMassD mental health day]
 * 11/02-11/03 - Lab Retreat
-* 11/05 - TBD
+* 11/05 - KW lead
 * 11/12 - TBD
 * 11/19 - TBD (CR lead)
 * 11/26 - [NO MEETING: Thanksgiving]
