@@ -13,7 +13,7 @@
 * 11/12 - Discussion with Dr. John Durban
 * 11/19 - Job discussion exercise (OM lead)
 * 11/26 - [NO MEETING: Thanksgiving]
-* 12/03 - TBD (SH lead)
+* 12/03 - LM practice talk: thesis defense (LM lead)
 * 12/10 - TBD (CR lead)
 * 12/17 - silly season
 
