@@ -1,5 +1,10 @@
 # Fay lab meeting schedule
 
+## Winter 2026
+* 01/07 – Practice AFS presentations & posters (AA,CP,CR,VS,KW,SW) 
+* 01/14 - NO MEETING (AFS SNEC meeting)
+* 01/21 - TBD
+
 ## Fall 2025
 * 09/17 – Meet the lab (KR facilitate)
 * 09/24 - EFH source document project primer (KR lead)
@@ -14,8 +19,8 @@
 * 11/19 - Job discussion exercise (OM lead)
 * 11/26 - [NO MEETING: Thanksgiving]
 * 12/03 - LM practice talk: thesis defense (LM lead)
-* 12/10 - TBD (CR lead)
-* 12/17 - silly season
+* 12/10 - matching job qualifications to experience (CR lead)
+* 12/17 - SR Atlantis visualization presentation (SR lead) + FishNShips
 
 ## Summer 2025
 * 06/03 – Sci Comm Working Session
