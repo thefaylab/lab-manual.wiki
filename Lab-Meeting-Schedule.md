@@ -3,7 +3,7 @@
 ## Winter 2026
 * 01/07 – Practice AFS presentations & posters (AA,CP,CR,VS,KW,SW) 
 * 01/14 - NO MEETING (AFS SNEC meeting)
-* 01/21 - TBD
+* 01/21 - Cristina's proposal defense practice 
 
 ## Fall 2025
 * 09/17 – Meet the lab (KR facilitate)
