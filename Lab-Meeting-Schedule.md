@@ -3,7 +3,7 @@
 ## Spring 2026
 * 01/29 – Cristina's dissertation proposal defense
 * 02/05 - State of the lab + your semester needs a plan (GF lead)
-* 02/12 - Lab meeting scheduling (OM lead)
+* 02/12 - TBD
 * 02/19 - TBD
 * 02/26 - TBD
 * 03/05 - TBD
