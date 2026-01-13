@@ -1,7 +1,7 @@
 # Fay lab meeting schedule
 
 ## Spring 2026
-* 01/29 – Cristina's dissertation proposal defence
+* 01/29 – Cristina's dissertation proposal defense
 * 02/05 - State of the lab + your semester needs a plan (GF lead)
 * 02/12 - Lab meeting scheduling (OM lead)
 * 02/19 - TBD
