@@ -1,5 +1,23 @@
 # Fay lab meeting schedule
 
+## Spring 2026
+* 01/29 – Cristina's dissertation proposal defence
+* 02/05 - State of the lab + your semester needs a plan (GF lead)
+* 02/12 - Lab meeting scheduling (OM lead)
+* 02/19 - TBD
+* 02/26 - TBD
+* 03/05 - TBD
+* 03/12 - TBD
+* 03/19 - TBD
+* 03/26 - TBD
+* 04/02 - TBD
+* 04/09 - TBD
+* 04/16 - TBD
+* 04/23 - TBD
+* 04/30 - TBD
+* 05/07 - TBD
+* 05/14 - TBD
+
 ## Winter 2026
 * 01/07 – Practice AFS presentations & posters (AA,CP,CR,VS,KW,SW) 
 * 01/14 - NO MEETING (AFS SNEC meeting)
