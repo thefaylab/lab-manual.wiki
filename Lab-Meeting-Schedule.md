@@ -7,16 +7,16 @@
 * 02/19 - TBD
 * 02/26 - TBD
 * 03/05 - TBD
-* 03/12 - TBD
-* 03/19 - TBD
-* 03/26 - TBD
+* 03/12 - IMS symposium poster feedback?
+* 03/19 - No meeting [Spring Break] (Courage Builder externship lab tour in the am)
+* 03/26 - IMS symposium practice presentations?
 * 04/02 - TBD
 * 04/09 - TBD
 * 04/16 - TBD
 * 04/23 - TBD
 * 04/30 - TBD
 * 05/07 - TBD
-* 05/14 - TBD
+* 05/14 - No meeting [Commencement]
 
 ## Winter 2026
 * 01/07 – Practice AFS presentations & posters (AA,CP,CR,VS,KW,SW) 
