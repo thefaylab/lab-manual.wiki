@@ -5,8 +5,8 @@
 * 02/05 - State of the lab + your semester needs a plan (GF lead)
 * 02/12 - TBD
 * 02/19 - TBD
-* 02/26 - TBD
-* 03/05 - TBD
+* 02/26 - VS lead - topic TBD
+* 03/05 - AA lead - topic TBD
 * 03/12 - IMS symposium poster feedback?
 * 03/19 - No meeting [Spring Break] (Courage Builder externship lab tour in the am)
 * 03/26 - IMS symposium practice presentations?
