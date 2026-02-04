@@ -3,7 +3,7 @@
 ## Spring 2026
 * 01/29 – Cristina's dissertation proposal defense
 * 02/05 - State of the lab + your semester needs a plan (GF lead)
-* 02/12 - TBD
+* 02/12 - LH lead - Project grant proposal brainstorm - OM lead as backup
 * 02/19 - SH Lead – Topic TBD
 * 02/26 - VS lead - topic TBD
 * 03/05 - AA lead - topic TBD
