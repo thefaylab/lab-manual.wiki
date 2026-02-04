@@ -10,7 +10,7 @@
 * 03/12 - IMS symposium poster feedback?
 * 03/19 - No meeting [Spring Break] (Courage Builder externship lab tour in the am)
 * 03/26 - IMS symposium practice presentations?
-* 04/02 - TBD
+* 04/02 - RI Lead - Topic TBD
 * 04/09 - TBD
 * 04/16 - TBD
 * 04/23 - TBD
