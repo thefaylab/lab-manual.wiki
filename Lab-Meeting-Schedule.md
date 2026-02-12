@@ -12,7 +12,7 @@
 * 03/26 - IMS symposium practice presentations?
 * 04/02 - RI Lead - Topic TBD
 * 04/09 - CR Lead - Topic TBD
-* 04/16 - TBD
+* 04/16 - KW - Topic TBD
 * 04/23 - TBD
 * 04/30 - TBD
 * 05/07 - TBD
