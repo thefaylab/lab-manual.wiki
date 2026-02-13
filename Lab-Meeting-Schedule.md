@@ -4,7 +4,8 @@
 * 01/29 – Cristina's dissertation proposal defense
 * 02/05 - State of the lab + your semester needs a plan (GF lead)
 * 02/12 - LH lead - Project grant proposal brainstorm
-* 02/19 - SH Lead – Topic TBD
+* 02/19 - SH Lead – Paper Discussion: Good practices, trade-offs, and precautions for model diagnostics in
+integrated stock assessments (Kapur et al. 2025)
 * 02/26 - VS lead - topic TBD
 * 03/05 - AA lead - topic TBD
 * 03/12 - IMS symposium poster feedback?
