@@ -6,7 +6,7 @@
 * 02/12 - LH lead - Project grant proposal brainstorm
 * 02/19 - SH Lead – Paper Discussion: Good practices, trade-offs, and precautions for model diagnostics in
 integrated stock assessments (Kapur et al. 2025)
-* 02/26 - VS lead - topic TBD
+* 02/26 - VS lead - Taming the ocean of data: Breaking the human bottleneck in scientific research
 * 03/05 - AA lead - topic TBD
 * 03/12 - IMS symposium poster feedback?
 * 03/19 - No meeting [Spring Break] (Courage Builder externship lab tour in the am)
