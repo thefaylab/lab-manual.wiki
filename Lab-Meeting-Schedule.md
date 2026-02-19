@@ -14,7 +14,7 @@ integrated stock assessments (Kapur et al. 2025)
 * 04/02 - RI Lead - Topic TBD
 * 04/09 - CR Lead - Topic TBD
 * 04/16 - KW - Topic TBD
-* 04/23 - TBD
+* 04/23 - CP - Topic TBD
 * 04/30 - TBD
 * 05/07 - TBD
 * 05/14 - No meeting [Commencement]
