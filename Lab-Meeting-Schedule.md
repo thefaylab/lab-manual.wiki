@@ -7,7 +7,7 @@
 * 02/19 - SH Lead – Paper Discussion: Good practices, trade-offs, and precautions for model diagnostics in
 integrated stock assessments (Kapur et al. 2025)
 * 02/26 - VS lead - Taming the ocean of data: Breaking the human bottleneck in scientific research
-* 03/05 - AA lead - topic TBD
+* 03/05 - AA lead - From data to decisions: Fundamentals of machine learning and its use cases
 * 03/12 - IMS symposium poster feedback?
 * 03/19 - No meeting [Spring Break] (Courage Builder externship lab tour in the am)
 * 03/26 - IMS symposium practice presentations?
