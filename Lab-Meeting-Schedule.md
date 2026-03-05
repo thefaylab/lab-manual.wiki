@@ -14,8 +14,8 @@ integrated stock assessments (Kapur et al. 2025)
 * 04/02 - RI Lead - Topic TBD, QuantFish workshop (Rich Bell) (3:30 PM) (Rescheduled)
 * 04/09 - QuantFish workshop (Sarah Gaichas) (3:30 PM)
 * 04/16 - KW - Topic TBD
-* 04/23 - CP - Topic TBD
-* 04/30 - TBD
+* 04/23 - CR - Topic TBD
+* 04/30 - CP - Topic TBD
 * 05/07 - TBD
 * 05/14 - No meeting [Commencement]
 
