@@ -17,7 +17,7 @@ integrated stock assessments (Kapur et al. 2025)
 * 04/23 - CR - Topic TBD
 * 04/30 - CP - Topic TBD
 * 05/07 - TBD
-* 05/14 - No meeting [Commencement]
+* 05/14 - TBD
 
 ## Winter 2026
 * 01/07 – Practice AFS presentations & posters (AA,CP,CR,VS,KW,SW) 
