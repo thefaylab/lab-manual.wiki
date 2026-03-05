@@ -8,10 +8,10 @@
 integrated stock assessments (Kapur et al. 2025)
 * 02/26 - VS lead - Taming the ocean of data: Breaking the human bottleneck in scientific research
 * 03/05 - AA lead - From data to decisions: Fundamentals of machine learning and its use cases
-* 03/12 - QuantFish workshop (Rich Bell) (3:30 PM)
+* 03/12 - 
 * 03/19 - [Spring Break] Courage Builder externship lab tour in the am, QuantFish workshop (Curry Cunningham) (3:30 PM)
 * 03/26 - IMS symposium practice presentations?
-* 04/02 - RI Lead - Topic TBD
+* 04/02 - RI Lead - Topic TBD, QuantFish workshop (Rich Bell) (3:30 PM) (Rescheduled)
 * 04/09 - QuantFish workshop (Sarah Gaichas) (3:30 PM)
 * 04/16 - KW - Topic TBD
 * 04/23 - CP - Topic TBD
