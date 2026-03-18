@@ -10,12 +10,12 @@ integrated stock assessments (Kapur et al. 2025)
 * 03/05 - AA lead - From data to decisions: Fundamentals of machine learning and its use cases
 * 03/12 - IMS poster/lightning talk feedback session
 * 03/19 - [Spring Break] Courage Builder externship lab tour in the am, QuantFish workshop (Curry Cunningham) (3:30 PM)
-* 03/26 - IMS symposium practice presentations?
-* 04/02 - RI Lead - Topic TBD, QuantFish workshop (Rich Bell) (3:30 PM) (Rescheduled)
+* 03/26 - OM lead - Collaborative social coding discussion
+* 04/02 - QuantFish workshop (Rich Bell) (3:30 PM)
 * 04/09 - QuantFish workshop (Sarah Gaichas) (3:30 PM)
 * 04/16 - KW - Topic TBD
 * 04/23 - RI - Topic TBD
-* 04/30 - CP - Topic TBD
+* 04/30 - Debie Duarte's PhD defense (1:00 PM)
 * 05/07 - CR - Topic TBD
 * 05/14 - TBD
 
