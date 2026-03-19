@@ -17,7 +17,7 @@ integrated stock assessments (Kapur et al. 2025)
 * 04/23 - RI - Topic TBD
 * 04/30 - Debie Duarte's PhD defense (1:00 PM)
 * 05/07 - CR - Topic TBD
-* 05/14 - TBD
+* 05/14 - CP - Topic TBD
 
 ## Winter 2026
 * 01/07 – Practice AFS presentations & posters (AA,CP,CR,VS,KW,SW) 
