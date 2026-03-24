@@ -13,7 +13,7 @@ integrated stock assessments (Kapur et al. 2025)
 * 03/26 - OM lead - Collaborative social coding discussion
 * 04/02 - QuantFish workshop (Rich Bell) (3:30 PM)
 * 04/09 - QuantFish workshop (Sarah Gaichas) (3:30 PM)
-* 04/16 - KW - Topic TBD
+* 04/16 - Amanda Hart lead - dissertation defense practice
 * 04/23 - RI - Topic TBD
 * 04/30 - Debie Duarte's PhD defense (1:00 PM)
 * 05/07 - CR - Topic TBD
