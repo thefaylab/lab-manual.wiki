@@ -17,7 +17,7 @@ integrated stock assessments (Kapur et al. 2025)
 * 04/23 - Lab Meeting w/ Robert Wildermuth
 * 04/27 - Amanda Hart's PhD defense (1:30 PM)
 * 04/30 - Debie Duarte's PhD defense (1:00 PM)
-* 05/07 - Rowan Ignatius MS Thesis Defense Practice 
+* 05/07 - Rowan Ignatius: Agentic AI 
 * 05/14 - CP - Topic TBD
 
 ## Winter 2026
