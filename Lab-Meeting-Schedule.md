@@ -18,7 +18,7 @@ integrated stock assessments (Kapur et al. 2025)
 * 04/27 - Amanda Hart's PhD defense (1:30 PM)
 * 04/30 - Debie Duarte's PhD defense (1:00 PM)
 * 05/07 - Rowan Ignatius: Agentic AI 
-* 05/14 - CP leads - Garrett's presentation practice  
+* 05/14 - CP lead - Garrett's presentation practice  
 
 ## Winter 2026
 * 01/07 – Practice AFS presentations & posters (AA,CP,CR,VS,KW,SW) 
