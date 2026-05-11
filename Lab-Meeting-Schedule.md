@@ -1,5 +1,22 @@
 # Fay lab meeting schedule
 
+## Summer 2026
+* 05/21 - No meeting due to commencement
+* 05/28 - KW lead?
+* 06/04 - CP lead?
+* 06/11 - Green Growth and Resilience Sustainability Solutions Lecture at UMass Boston (remote or in-person)
+* 06/18 - CR lead?
+* 06/25 - TBD
+* 07/02 - TBD
+* 07/09 - TBD
+* 07/16 - TBD
+* 07/23 - TBD
+* 07/30 - TBD
+* 08/06 - TBD
+* 08/13 - TBD
+* 08/20 - TBD
+* 08/27 - TBD
+
 ## Spring 2026
 * 01/29 – Cristina's dissertation proposal defense
 * 02/05 - State of the lab + your semester needs a plan (GF lead)
