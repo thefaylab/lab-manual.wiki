@@ -3,7 +3,7 @@
 ## Summer 2026
 * 05/21 - No meeting due to commencement
 * 05/28 - KW lead?
-* 06/04 - CP lead?
+* 06/04 - CP lead - How to write a cover letter for a job. 
 * 06/11 - Green Growth and Resilience Sustainability Solutions Lecture at UMass Boston (remote or in-person)
 * 06/18 - CR lead?
 * 06/25 - TBD
