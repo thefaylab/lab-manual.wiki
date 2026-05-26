@@ -5,14 +5,14 @@
 * 05/28 - KW lead - Recent Changes to U.S. Fisheries Management Policy
 * 06/04 - CP lead - How to write a cover letter for a job. 
 * 06/11 - Green Growth and Resilience Sustainability Solutions Lecture at UMass Boston (remote or in-person)
-* 06/18 - CR lead?
+* 06/18 - CR lead - TBD
 * 06/25 - TBD
 * 07/02 - TBD
 * 07/09 - TBD
 * 07/16 - SH Lead
 * 07/23 - TBD
 * 07/30 - TBD
-* 08/06 - TBD
+* 08/06 - CR lead - dissertation defense practice 
 * 08/13 - TBD
 * 08/20 - TBD
 * 08/27 - TBD
