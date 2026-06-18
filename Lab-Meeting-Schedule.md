@@ -7,7 +7,7 @@
 * 06/11 - Green Growth and Resilience Sustainability Solutions Lecture at UMass Boston (remote, 10:30-11:30)
 * 06/18 - CR lead - Discussion of Kaplan et al. 2026
 * 06/25 - TBD
-* 07/02 - TBD
+* 07/02 - OM lead - topic TBD - maybe feedback on analysis for first dissertation chapter?
 * 07/09 - TBD
 * 07/16 - SH Lead
 * 07/23 - TBD
