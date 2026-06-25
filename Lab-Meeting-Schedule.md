@@ -6,8 +6,8 @@
 * 06/04 - CP lead - How to write a cover letter for a job. 
 * 06/11 - Green Growth and Resilience Sustainability Solutions Lecture at UMass Boston (remote, 10:30-11:30)
 * 06/18 - CR lead - Paper discussion: The devil’s in the details when using correlative and mechanistic species distribution models to inform multispecies and ecosystem models (Kaplan et al. 2026)
-* 06/25 - Roundtable check-in on current projects/work session
-* 07/02 - TBD
+* 06/25 - Brainstorming topics for lab meetings/work session
+* 07/02 - Group discussion of Odell et al. 2026
 * 07/09 - OM lead - Discussion of current funding sources(?)
 * 07/16 - SH Lead
 * 07/23 - TBD
