@@ -14,7 +14,7 @@
 * 07/30 - TBD
 * 08/06 - CR lead - dissertation defense practice 
 * 08/13 - TBD
-* 08/20 - TBD
+* 08/20 - CP dissertation update presentation 
 * 08/27 - TBD
 
 ## Spring 2026
