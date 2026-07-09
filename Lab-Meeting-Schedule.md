@@ -8,14 +8,14 @@
 * 06/18 - CR lead - Paper discussion: The devil’s in the details when using correlative and mechanistic species distribution models to inform multispecies and ecosystem models (Kaplan et al. 2026)
 * 06/25 - Brainstorming topics for lab meetings/work session
 * 07/02 - Group discussion of Odell et al. 2026
-* 07/09 - OM lead - Discussion of current funding sources(?)
-* 07/16 - SH Lead
-* 07/23 - TBD
-* 07/30 - TBD
+* 07/09 - OM lead - Discussion of current funding sources
+* 07/16 - SH Lead - TBD
+* 07/23 - KR lead - TBD
+* 07/30 - GK lead - TBD
 * 08/06 - CR lead - dissertation defense practice 
-* 08/13 - TBD
-* 08/20 - TBD 
-* 08/27 - CP: dissertation update presentation
+* 08/13 - SW lead - TBD
+* 08/20 - LH lead - TBD 
+* 08/27 - CP lead - dissertation update presentation
 
 ## Spring 2026
 * 01/29 – Cristina's dissertation proposal defense
