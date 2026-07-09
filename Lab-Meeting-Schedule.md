@@ -13,7 +13,7 @@
 * 07/23 - KR lead - TBD
 * 07/30 - GK lead - TBD
 * 08/06 - CR lead - dissertation defense practice 
-* 08/13 - SW lead - TBD
+* 08/13 - SW lead - Writing manuscripts in RMarkdown (and possibly collaborative RMarkdown)
 * 08/20 - LH lead - TBD 
 * 08/27 - CP lead - dissertation update presentation
 
