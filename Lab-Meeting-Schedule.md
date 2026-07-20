@@ -9,8 +9,8 @@
 * 06/25 - Brainstorming topics for lab meetings/work session
 * 07/02 - Group discussion of Odell et al. 2026
 * 07/09 - OM lead - Discussion of current funding sources
-* 07/16 - SH Lead - TBD
-* 07/23 - KR lead - TBD
+* 07/16 - SH Lead - Making your web presence
+* 07/23 - KR lead - Webinar: Harvest Strategies, Exceptional Circumstances: Preparing for the Unexpected
 * 07/30 - GK lead - TBD
 * 08/06 - CR lead - dissertation defense practice 
 * 08/13 - SW lead - Writing manuscripts in RMarkdown (and possibly collaborative RMarkdown)
