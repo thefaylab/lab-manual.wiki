@@ -14,9 +14,8 @@
 * 07/30 - GK lead - TBD
 * 08/06 - CR lead - dissertation defense practice 
 * 08/13 - SW lead - Writing manuscripts in RMarkdown (and possibly collaborative RMarkdown)
-* 08/20 - LH lead - TBD 
-* 08/27 - CP lead - dissertation update presentation
-
+* 08/20 - CP lead - dissertation update presentation
+* 08/27 - LH lead - TBD 
 ## Spring 2026
 * 01/29 – Cristina's dissertation proposal defense
 * 02/05 - State of the lab + your semester needs a plan (GF lead)
