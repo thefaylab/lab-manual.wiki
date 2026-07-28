@@ -12,7 +12,7 @@
 * 07/16 - SH Lead - Making your web presence
 * 07/23 - KR lead - Webinar: Harvest Strategies, Exceptional Circumstances: Preparing for the Unexpected
 * 07/30 - GK lead - Shut up and write
-* 08/06 - CR lead - dissertation defense practice 
+* 08/06 - RI lead - dissertation defense practice 
 * 08/13 - SW lead - Writing manuscripts in RMarkdown (and possibly collaborative RMarkdown)
 * 08/20 - CP lead - dissertation update presentation
 * 08/27 - LH lead - TBD 
