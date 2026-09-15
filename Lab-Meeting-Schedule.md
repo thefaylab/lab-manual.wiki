@@ -1,8 +1,8 @@
 # Fay lab meeting schedule
 * 09/17 – Fay Lab Curriculum Building 
 * 09/24 – Collaboration Mtg
-* 10/01 – TBD
-* 10/08 – CR Dissertation Defense Practice 
+* 10/01 – DFO PhD Dissertation Defense: Drake Ssempijja 
+* 10/08 – Catalina Roman Dissertation Defense Practice 
 * 10/15 – TBD
 * 10/22 – TBD
 * 10/29 – Collaboration Mtg
