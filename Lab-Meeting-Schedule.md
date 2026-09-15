@@ -1,4 +1,18 @@
 # Fay lab meeting schedule
+* 09/17 – Fay Lab Curriculum Building 
+* 09/24 – Collaboration Mtg
+* 10/01 – TBD
+* 10/08 – CR Dissertation Defense Practice 
+* 10/15 – TBD
+* 10/22 – TBD
+* 10/29 – Collaboration Mtg
+* 11/05 – TBD
+* 11/12 – TBD
+* 11/19 – TBD
+* 11/26 – Collaboration Mtg
+* 12/03 – TBD
+* 12/10 – TBD
+* 12/17 – TBD 
 
 ## Summer 2026
 * 05/21 - No meeting due to commencement
