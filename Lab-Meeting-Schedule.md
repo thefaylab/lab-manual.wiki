@@ -1,18 +1,17 @@
 # Fay lab meeting schedule
 * 09/17 – Fay Lab Curriculum Building 
-* 09/24 – Collaboration Mtg
-* 10/01 – DFO PhD Dissertation Defense: Drake Ssempijja 
+* 09/24 – Collaboration Meeting
+* 10/01 – DFO PhD Dissertation Defense: Drake Ssempijja [1:00 PM]
 * 10/08 – Catalina Roman Dissertation Defense Practice 
 * 10/15 – TBD
 * 10/22 – TBD
-* 10/29 – Collaboration Mtg
-* 11/05 – TBD
-* 11/12 – TBD
-* 11/19 – TBD
-* 11/26 – Collaboration Mtg
+* 10/29 – Collaboration Meeting
+* 11/05 – Workshop: Critical Info Literacy Practices w/ STEM Librarian Kate Boylan
+* 11/12 – Workshop: Literature Review & Citation Management w/ STEM Librarian Kate Boylan
+* 11/19 – Collaboration Meeting
 * 12/03 – TBD
 * 12/10 – TBD
-* 12/17 – TBD 
+* 12/17 – Collaboration Meeting
 
 ## Summer 2026
 * 05/21 - No meeting due to commencement
