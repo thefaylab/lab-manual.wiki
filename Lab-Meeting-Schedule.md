@@ -3,8 +3,8 @@
 * 09/24 – Collaboration Meeting
 * 10/01 – DFO PhD Dissertation Defense: Drake Ssempijja [1:00 PM]
 * 10/08 – Catalina Roman Dissertation Defense Practice 
-* 10/15 – TBD
-* 10/22 – TBD
+* 10/15 – Lab Manual Resource Doc: CLI/Bash/R
+* 10/22 – Lab Manual Resource Doc: Industry Collab / Stats 101 
 * 10/29 – Collaboration Meeting
 * 11/05 – Workshop: Critical Info Literacy Practices w/ STEM Librarian Kate Boylan
 * 11/12 – Workshop: Literature Review & Citation Management w/ STEM Librarian Kate Boylan
