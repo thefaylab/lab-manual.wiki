@@ -9,7 +9,7 @@
 * 11/05 – Workshop: Critical Info Literacy Practices w/ STEM Librarian Kate Boylan
 * 11/12 – Workshop: Literature Review & Citation Management w/ STEM Librarian Kate Boylan
 * 11/19 – Collaboration Meeting
-* 12/03 – Lab manual Resource Doc: U.S Fishery Management Overview
+* 12/03 – Practice defense Catalina
 * 12/10 – Lab Manual Resource Doc: Github 
 * 12/17 – Collaboration Meeting
 
